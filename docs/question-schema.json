@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tip2cikmis.local/schemas/question-schema.json",
+  "title": "Tıp2Çıkmış Soru Bankası Şeması",
+  "description": "Tıp fakültesi Dönem 2 çıkmış sınav sorularını PDF'lerden veya yönetim panelinden aktarmak için standart JSON veri şeması.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "year",
+      "committee",
+      "subject",
+      "topic",
+      "stem",
+      "options",
+      "correctIndex",
+      "explanation"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 3,
+        "pattern": "^[a-zA-Z0-9_-]+$",
+        "description": "Benzersiz soru kimliği (ör. q-2025-kvs-fiz-01)."
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 2000,
+        "maximum": 2035,
+        "description": "Sınav bitiş yılı (ör. 2025-2026 sınavı için 2026)."
+      },
+      "academicYear": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{4}$",
+        "description": "Akademik sınav yılı etiketi (ör. 2025-2026)."
+      },
+      "questionNumber": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 500,
+        "description": "Sınav kitapçığındaki orijinal soru numarası."
+      },
+      "committee": {
+        "type": "string",
+        "minLength": 2,
+        "description": "Ders kurulu / komite adı (ör. Kardiyovasküler Sistem)."
+      },
+      "subject": {
+        "type": "string",
+        "minLength": 2,
+        "description": "Ders adı (ör. Fizyoloji, Anatomi, Histoloji, Biyokimya, Mikrobiyoloji)."
+      },
+      "topic": {
+        "type": "string",
+        "minLength": 2,
+        "description": "Alt konu başlığı (ör. Kardiyak Siklus)."
+      },
+      "stem": {
+        "type": "string",
+        "minLength": 10,
+        "description": "Soru kökü / metni."
+      },
+      "options": {
+        "type": "array",
+        "minItems": 5,
+        "maxItems": 5,
+        "prefixItems": [
+          { "type": "string", "minLength": 1 },
+          { "type": "string", "minLength": 1 },
+          { "type": "string", "minLength": 1 },
+          { "type": "string", "minLength": 1 },
+          { "type": "string", "minLength": 1 }
+        ],
+        "items": false,
+        "description": "A, B, C, D, E sırasıyla tam 5 şık."
+      },
+      "correctIndex": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 4,
+        "description": "Doğru şıkkın 0 tabanlı indeksi (0=A, 1=B, 2=C, 3=D, 4=E)."
+      },
+      "explanation": {
+        "type": "string",
+        "minLength": 10,
+        "description": "Detaylı çözüm ve diğer şıkların kısa açıklaması."
+      },
+      "reference": {
+        "type": "string",
+        "description": "Kaynak kitap veya ders notu referansı (isteğe bağlı)."
+      },
+      "imageUrl": {
+        "type": "string",
+        "description": "Görsel bağlantısı: /images/... yerel yol, https:// URL veya data:image/... DataURL (isteğe bağlı)."
+      },
+      "imageCaption": {
+        "type": "string",
+        "description": "Görsel altı açıklaması (isteğe bağlı)."
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 },
+        "description": "Arama ve filtreleme etiketleri (isteğe bağlı)."
+      },
+      "isCustom": {
+        "type": "boolean",
+        "description": "Yönetim paneli veya toplu içe aktarma ile eklendiyse true."
+      },
+      "createdAt": {
+        "type": "string",
+        "description": "ISO-8601 oluşturulma zamanı."
+      }
+    }
+  }
+}

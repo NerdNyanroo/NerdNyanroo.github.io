@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "q-2023-2024-001",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 1,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Larinks Anatomisi ve Fonksiyonu",
+    "stem": "Aşağıda verilen ifadelerden hangisi veya hangileri doğrudur?\nI. Rima glottidis'i açan tek kasın siniri N.laryngeus recurrens'tir.\nII. Sağlıklı bir larynx'te dinlenme pozisyonunda rima glottidis pars intermembranacea üçgen, pars interarytenoidea dörtgen şeklindedir.\nIII. Plica vestibularis ve rima vestibuli ham sesin oluşturulduğu kısımlardır.\nIV. Membrana cricovocalis'in alt kenarı lig. vocale'yi oluştururken, membrana quadrangularis'in üst serbest kenarına lig.vestibulare denir.",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II, III ve IV",
+      "III ve IV",
+      "II ve IV"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rima glottidis'i açan tek kas olan m. cricoarytenoideus posterior, n. laryngeus recurrens tarafından uyarılır ve dinlenme konumunda pars intermembranacea üçgen, pars interarytenoidea dörtgen şeklindedir. Plica vocalis ham sesin oluştuğu yapıdır ve membrana cricovocalis'in üst serbest kenarı lig. vocale'yi, membrana quadrangularis'in alt serbest kenarı lig. vestibulare'yi oluşturur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 1"
+  },
+  {
+    "id": "q-2023-2024-002",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 2,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Larinks Sinir Felçleri",
+    "stem": "Aşağıdakilerden hangisi n.laryngeus superior felcinde görülebilecek durumlardan birisidir?",
+    "options": [
+      "M.arytenoideus posterior çalışmayacaktır.",
+      "M.arytenoideus transversus ve obliquus çalışmayacaktır.",
+      "Ses derin ve kısıktır.",
+      "Ciddi solunum yetersizliği görülür.",
+      "Etkilenen ses teli orta hatta tespit edilir."
+    ],
+    "correctIndex": 2,
+    "explanation": "N. laryngeus superior'un ramus externus'u vokal kordları geren m. cricothyroideus'u innerve eder. Bu sinirin felcinde vokal kord gerginliği kaybolduğu için ses derin, kısık ve zayıf çıkar; tiz sesler oluşturulamaz.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 2"
+  },
+  {
+    "id": "q-2023-2024-003",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 3,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Trakea Torasik Komşulukları",
+    "stem": "Aşağıda verilen ifadelerden hangisi trachea pars thoracica (toraks parçası)'nın sağ kısımda komşuluğunu yapar?",
+    "options": [
+      "Arcus aortae",
+      "Oesophagus",
+      "Manubrium sterni",
+      "V.azygos",
+      "Arcus venosus juguli"
+    ],
+    "correctIndex": 3,
+    "explanation": "Trachea pars thoracica'nın sağ tarafında v. azygos kemer yaparak öne doğru ilerleyip v. cava superior'a dökülür ve önemli bir sağ komşuluk oluşturur. Arcus aortae solda, oesophagus ise arkada yer alır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 3"
+  },
+  {
+    "id": "q-2023-2024-004",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 4,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Vena Cava Superior Sendromu",
+    "stem": "50 yaşında bir erkek hasta. Yapılan fizik muayenede, göğsünün üst yarısında, boynunda ve yüzde ödem ve kızarıklık bulgusu mevcuttur. Kollar yukarı kaldırıldığında üst ekstremitenin venlerinin boşaltım yapamadığı için kişiye üst vena cava sendromu teşhisi koyulmuştur. Bu durumun en muhtemel sebebi aşağıdakilerden hangisi olabilir?",
+    "options": [
+      "Apertura thoracica superior'da bronkojenik karsinom",
+      "Glandula suprarenalis'te hematojenik metastaz",
+      "Sağ apex pulmonis'te bronkojenik karsinom",
+      "Sağ hilum pulmonis'te bronkojenik karsinom",
+      "Sol apex pulmonis'te bronkojenik karsinom"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vena cava superior sağ akciğer hilumuna (hilum pulmonis dexter) yakın komşulukta seyreder. Bu bölgedeki bronkojenik karsinomun veni dıştan basıya uğratması sonucu üst vena cava sendromu bulguları gelişir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 4"
+  },
+  {
+    "id": "q-2023-2024-005",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 5,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Toraks Duvarı Damarları",
+    "stem": "Thoraks duvarı damar sinir tesisatı ve mediastinum ile ilgili aşağıda verilen ifadelerden hangisi veya hangileri doğrudur?\nI. A.musculophrenica, a.thoracica interna'nın dalıdır.\nII. Vv.intercostalis posterior I, V.azygos'a dökülür.\nIII. V.thoracica interna, v.brachiocephalica'ya dökülür.\nIV. V.hemiazygos, Th12 düzeyinde V.azygos'la birleşir.",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 1,
+    "explanation": "A. musculophrenica, a. thoracica interna'nın uç dalıdır ve v. thoracica interna doğrudan v. brachiocephalica'ya dökülür. İlk posterior interkostal ven v. brachiocephalica'ya açılır, v. hemiazygos ise genellikle Th8-Th9 düzeyinde v. azygos ile birleşir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 5"
+  },
+  {
+    "id": "q-2023-2024-006",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 6,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Burun Boşluğu ve Paranazal Sinüsler",
+    "stem": "Sinüs maxillaris lateral duvarında yer alan bir sinonazal tümörü çıkarmak için robotik cerrahi ile sinonazal koridor açmak ve ameliyat alanını genişletmek için hangi yapının kaldırılması gerekmez?",
+    "options": [
+      "Processus uncinatus",
+      "Concha nasalis inferior",
+      "Cellulae ethmoidales medius",
+      "Meatus nasi medius",
+      "Recessus sphenoethmoidalis"
+    ],
+    "correctIndex": 4,
+    "explanation": "Sinüs maxillaris'in lateral duvarına ulaşmak için açılan sinonazal koridorda alt/orta meatus ve ethmoidal yapılarla ilgili bölgeler geçilebilir. Recessus sphenoethmoidalis ise burun boşluğunun en üst-arka kısmında olup sfenoid sinüsün açıldığı alandır ve bu yaklaşımda kaldırılması gerekmez.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 6"
+  },
+  {
+    "id": "q-2023-2024-007",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 7,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Fetal Dolaşım Yapıları",
+    "stem": "Fetüste ductus arteriosus'un işlevi nedir?",
+    "options": [
+      "Tam oksijenli kanı plasentadan v. cava inferior'a iletmek.",
+      "Oksijen miktarı bakımından nispeten daha zengin olan kanı sağ atrium'dan sol atrium'a iletmek.",
+      "Sağ atriumdaki karışık kanı pulmoner arterlere iletmek.",
+      "Truncus pulmonalis'teki karışık kanı aorta thoracica'nın başlangıcına iletmek.",
+      "Oksijen miktarı bakımından nispeten daha zengin olan kanı umbilikal arterlere doğrudan iletmek."
+    ],
+    "correctIndex": 3,
+    "explanation": "Fetal dolaşımda ductus arteriosus, truncus pulmonalis'teki karışık kanı akciğerlere gitmeden doğrudan aorta descendens/thoracica'nın başlangıcına (arcus aortae distali) şant eder. Doğumdan sonra kapanarak ligamentum arteriosum'u oluşturur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 7"
+  },
+  {
+    "id": "q-2023-2024-008",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 8,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Kalp Boşlukları Anatomisi",
+    "stem": "Trabecula septomarginalis nerede bulunur?",
+    "options": [
+      "Ventriculus dexter",
+      "Atrium dextrum",
+      "Ventriculus sinister",
+      "Atrium sinistrum",
+      "Sinus venarum cavarum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trabecula septomarginalis (moderatör bant), sağ ventrikülün (ventriculus dexter) boşluğunda septum interventriculare'den ön papiller kasın tabanına uzanır. İçerisinde sağ demet dalının (crus dextrum) liflerini taşır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 8"
+  },
+  {
+    "id": "q-2023-2024-009",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 9,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Koroner Arter Dalları",
+    "stem": "Aşağıdakilerden hangisi a. coronaria dextra'nın dalı değildir?",
+    "options": [
+      "R. marginalis dexter",
+      "R. interventricularis posterior",
+      "R. coni arteriosi",
+      "R. interventricularis anterior",
+      "R. nodi atrioventricularis"
+    ],
+    "correctIndex": 3,
+    "explanation": "R. interventricularis anterior (LAD), a. coronaria sinistra'nın terminal dalıdır. Diğer seçeneklerde yer alan dallar ise tipik olarak a. coronaria dextra'dan ayrılır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 9"
+  },
+  {
+    "id": "q-2023-2024-010",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 10,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Anatomi",
+    "topic": "Kalp İleti Sistemi Anatomisi",
+    "stem": "Nodus atrioventricularis aşağıdaki oluşumlardan hangisinin içerisinde bulunur?",
+    "options": [
+      "Septum interventriculare",
+      "M. papillaris",
+      "Koch üçgeni",
+      "Trabecula septomarginalis",
+      "Crista supraventricularis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nodus atrioventricularis (AV düğüm), sağ atriyumda koroner sinüs ağzı, Todaro tendonu ve triküspit kapağın septal yaprağı ile sınırlanan Koch üçgeninin içinde yer alır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 10"
+  },
+  {
+    "id": "q-2023-2024-011",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 11,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Kalp Duvarı Histolojisi",
+    "stem": "Hangisi/hangileri kalbin yapısal özelliklerine uygun ifadelerden birisi değildir?\nI. Purkinje lifleri küçük çaplı, miyofibrilden zengin ve subendotelyal yerleşimli liflerdir\nII. İnterventriküler septum, endokardiyumla örtülü olan yüzeyi hariç tamamen kalp kasından oluşmuştur\nIII. Septum membranaseum; trigona fibrosa ve annuli fibrosi ile birlikte kalbin fibröz iskeletini oluşturur\nIV. Atriyal kas lifleri, atriyal natriüretik peptid ve beyin natriüretik peptid içeren salgı granüllerine sahiptir\nV. Epikardiyum tek tabakalı mezotelyum hücreleri ile bunun altındaki bağ ve adipoz dokudan oluşmuştur",
+    "options": [
+      "I ve II",
+      "Yalnız I",
+      "III ve IV",
+      "Yalnız II",
+      "III, IV ve V"
+    ],
+    "correctIndex": 0,
+    "explanation": "Purkinje lifleri kalp kası hücrelerinden daha geniş çaplı ve miyofibrilden fakir (glikojenden zengin) özelleşmiş iletim lifleridir. Ayrıca interventriküler septum yalnızca kalp kasından değil, üst kısımda fibröz yapıda septum membranaseum'dan da oluşur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 11"
+  },
+  {
+    "id": "q-2023-2024-012",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 12,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Kapiller Damar Histolojisi",
+    "stem": "Aşağıdaki ifadelerden doğru olanı işaretleyiniz. Pencereli (fenestralı) kapillerler;",
+    "options": [
+      "Endotel hücreleri arasında sıkı bağlantıların olduğu kesintisiz tip kapillerlerdir.",
+      "Duvar yapısında endotel hücreleriyle birlikte makrofajlar da bulunur",
+      "Böbrek glomerüllerindekiler hariç fenestraları üzerinde ince bir diyafram vardır.",
+      "Düşük metabolik aktivitenin olduğu yerlerde daha yoğun olarak bulunur",
+      "Endotel altında bazal lamina devamlılık göstermez ya da tamamen yoktur."
+    ],
+    "correctIndex": 2,
+    "explanation": "Pencereli (fenestralı) kapillerler yoğun madde alışverişinin yapıldığı endokrin bezler, bağırsak mukozası ve böbrekte bulunur. Böbrek glomerüllerindekiler hariç fenestraların üzeri ince bir diyafram ile örtülüdür ve bazal laminaları devamlıdır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 12"
+  },
+  {
+    "id": "q-2023-2024-013",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 13,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Elastik Arter Histolojisi",
+    "stem": "Tunika medyası fenestralı konsantrik elastik lameller şeklinde düzenlenmiş olan damar tipi hangisidir?",
+    "options": [
+      "Arterioller",
+      "Orta çaplı arterler",
+      "Geniş arterler",
+      "Geniş venler",
+      "Venüller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Aorta ve ana dalları gibi geniş (elastik) arterlerin tunika medyası çok sayıda konsantrik, fenestralı elastik lamellerden oluşur. Bu yapı yüksek sistolik basınca dayanıklılık ve diyastolde elastik geri tepme sağlar.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 13"
+  },
+  {
+    "id": "q-2023-2024-014",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 14,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Nazal Kavite Histolojisi",
+    "stem": "Nazal kavite (burun boşluğu) ile ilgili tanımlamalardan hangisi yanlıştır?",
+    "options": [
+      "Vestibülde bulunan burun kılları (Vibrissae) solunan havadaki büyük partiküllerin tutulmasında fonksiyon görür.",
+      "Olfaktör mukozada yer alan olfaktör hücrelerin miyelinsiz aksonları lamina propriada demetler halinde düzenlenerek olfaktör siniri oluşturur.",
+      "Solunum bölümünde, lamina propria tabakasında seröz tipte Bowman bezleri yaygın olarak bulunur.",
+      "Paranazal hava sinüslerinin duktusları ile nazolakrimal duktus burunun lateral duvarına açılır.",
+      "Lateral duvarda bulunan turbinat kemiklerin üzeri solunum epiteli ile örtülüdür."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bowman bezleri solunum (respiratuar) bölümünde değil, koku alma bölgesindeki olfaktör mukozanın lamina propriasında yer alan seröz bezlerdir. Salgıları olfaktör reseptör yüzeyini temizleyip koku maddelerini çözer.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 14"
+  },
+  {
+    "id": "q-2023-2024-015",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 15,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Larinks Histolojisi",
+    "stem": "Larinks ile ilgili tanımlamalardan hangisi doğrudur?",
+    "options": [
+      "Tiroid ve krikoid kıkırdaklar larinksin tek kıkırdakları olup elastik tiptedir.",
+      "Kornikulat ve kuneiform kıkırdaklar larinksin çift kıkırdakları olup, hiyalin tiptedir.",
+      "Yalancı vokal kordların yüzeyi keratinize çok katlı yassı epitel ile örtülüdür.",
+      "Gerçek vokal katlantılar elastik yapıda vokal ligament ve iskelet kası yapısında m. vocalis içerir.",
+      "Epiglottis kıkırdağı tek olup, hiyalin tiptedir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Gerçek vokal katlantılar (plica vocalis) mekanik strese dayanıklı non-keratinize çok katlı yassı epitel ile örtülü olup derinlerinde elastik vokal ligament ve iskelet kası yapısında m. vocalis barındırır. Tiroid ve krikoid kıkırdaklar hiyalin, epiglottis ise elastik tiptedir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 15"
+  },
+  {
+    "id": "q-2023-2024-016",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 16,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Trakea Duvar Histolojisi",
+    "stem": "Trakea ile ilgili aşağıdaki tanımlamalardan hangisi yanlıştır?",
+    "options": [
+      "Goblet hücrelerini içeren silyalı psödostratifiye epitel ile döşelidir",
+      "Epitelin altında kalın, iyi gelişmiş bir bazal membran bulunur.",
+      "Lamina propria diffüz ve nodüler lenfatik dokuyu da içeren gevşek bağ dokusu yapısındadır.",
+      "Lamina propria ve submukoza tabakaları arasında belirgin bir düz kas tabakası bulunur.",
+      "Perikondrium ile çevrili C-şekilli hiyalin kıkırdak tabakası submukoza ve adventisya tabakaları arasında yerleşmiştir."
+    ],
+    "correctIndex": 3,
+    "explanation": "Trakeanın lamina propria ve submukoza tabakaları arasında düz kas tabakası (muskularis mukoza) değil, boyuna uzanan belirgin bir elastik lif bandı bulunur. Düz kas (m. trachealis) yalnızca arka duvardaki C-şekilli kıkırdak açıklığında yer alır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 16"
+  },
+  {
+    "id": "q-2023-2024-017",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 17,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Terminal Bronşiyol Histolojisi",
+    "stem": "Terminal bronşiyol yapısı ile ilgili olarak hangisi doğrudur?",
+    "options": [
+      "Silyalı psödostratifiye epitel ile döşelidir.",
+      "Epitelde bronşiolar sıvıya katkıda bulunan kulüp (Clara) hücreleri bulunur.",
+      "Epitelde goblet hücrelerinin sayısı belirgin olarak artmıştır.",
+      "Lamina propria tabakasında yaygın müko-seröz bezleri içerir.",
+      "Lamina propria tabakasında nodüler düzenlenmiş yaygın lenfositler içerir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Terminal bronşiyollerin tek katlı kübik/prizmatik epitelinde bronşiyoler sıvı salgısına ve detoksifikasyona katkı sağlayan kulüp (Clara) hücreleri bulunur. Bu düzeyde goblet hücreleri ve müko-seröz bezler bulunmaz.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 17"
+  },
+  {
+    "id": "q-2023-2024-018",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 18,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Respiratuar Distres Sendromu",
+    "stem": "Prematüre doğumlarda görülen respiratuar distres sendromu (RDS) ile ilgili olarak hangisi söylenemez?",
+    "options": [
+      "Surfaktan salgısı yetersizdir.",
+      "Tip II pnömositler iyi gelişmiştir ve yeterince salgı yapmaktadırlar.",
+      "Ekspirasyondan sonra alveollerde kollaps görülür.",
+      "İnspirasyonla alınan hava alveollere ulaşamaz.",
+      "Tedavi için yapay surfaktan verilir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Prematüre doğan bebeklerde tip II pnömositler henüz yeterince olgunlaşmadığı için surfaktan salgısı yetersizdir ve bu durum alveollerin kollapsına (atelektazi) yol açar. Dolayısıyla tip II pnömositlerin iyi gelişmiş ve yeterli salgı yaptığı ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 18"
+  },
+  {
+    "id": "q-2023-2024-019",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 19,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Kalp Embriyolojisi Yastıkları",
+    "stem": "Aşağıdakilerin hangisinin embriyonik gelişiminde endokardiyal yastıkların yeri yoktur?",
+    "options": [
+      "Triküspit kapak",
+      "Mitral kapak",
+      "Aortik kanal",
+      "Pulmoner kanal",
+      "Septum primum"
+    ],
+    "correctIndex": 4,
+    "explanation": "Endokardiyal yastıklar atriyoventriküler kapakların (mitral ve triküspit) ve çıkış yolu septumlarının (aortik ve pulmoner kanal) oluşumuna katılır. Septum primum ise ortak atriyum tavanından aşağı doğru büyüyen müsküler/membranöz bir çıkıntı olarak gelişir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 19"
+  },
+  {
+    "id": "q-2023-2024-020",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 20,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Histoloji",
+    "topic": "Fetal Damar Kalıntıları",
+    "stem": "Doğumdan sonra ligamentum teres hepatisi oluşturan yapı aşağıdakilerden hangisidir?",
+    "options": [
+      "Duktus venozus",
+      "Duktus arteriozus",
+      "Sol umbilikal ven",
+      "Sol vitellin ven",
+      "Sol umbilikal arter"
+    ],
+    "correctIndex": 2,
+    "explanation": "Doğumdan sonra sol umbilikal venin lümeni oblitere olarak karaciğerin falsiform ligamanının alt kenarında seyreden ligamentum teres hepatis'i oluşturur. Duktus venozus ise ligamentum venosum'a dönüşür.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 20"
+  },
+  {
+    "id": "q-2023-2024-021",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 21,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kardiyovasküler Sistem İşlevleri",
+    "stem": "Kardiyovasküler sistemi oluşturan yapıların işlevleriyle uyumlu olmayan eşleşme aşağıdakilerden hangisidir?",
+    "options": [
+      "Kalp – basınç pompası",
+      "Küçük arterler – direnç düzenleyici",
+      "Büyük arterler – kan depoları",
+      "Venler – düşük basınç rezervuarları",
+      "Otonom sinir sistemi – işlev düzenleyici"
+    ],
+    "correctIndex": 2,
+    "explanation": "Büyük arterler (elastik arterler) kan deposu değil, sistolde genişleyip diyastolde geri teperek kan akışını sürdüren basınç rezervuarlarıdır. Kan depoları olarak görev yapan düşük basınçlı kapasitans damarları venlerdir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 21"
+  },
+  {
+    "id": "q-2023-2024-022",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 22,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Hızlı Yanıt Aksiyon Potansiyeli",
+    "stem": "Aşağıdaki ifadelerden hangisi hızlı yanıt aksiyon potansiyeli ile uyumlu değildir?",
+    "options": [
+      "İstirahat membran potansiyeli -90 mV olup uyarı olmayan süre içinde sürekli değişkenlik gösterir.",
+      "Membranın depolarizasyon fazı çok hızlı oluşur.",
+      "Aksiyon potansiyelinin genliği yaklaşık 120 mV'dur.",
+      "Plato evresi görülür.",
+      "Repolarizasyondan sorumlu iyon hareketlerinin düzenlenmesinde kalsiyum kanallarının kapanması rol alır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ventriküler kas gibi hızlı yanıt aksiyon potansiyeli gösteren hücrelerin istirahat membran potansiyeli yaklaşık -90 mV olup uyarı gelmediği sürece stabildir. Uyarı olmadan sürekli değişkenlik gösteren (pacemaker) potansiyel yavaş yanıt hücrelerine özgüdür.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 22"
+  },
+  {
+    "id": "q-2023-2024-023",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 23,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Yavaş Yanıt Aksiyon Potansiyeli",
+    "stem": "Aşağıdaki ifadelerden hangisi yavaş yanıt aksiyon potansiyelinin özellikleri ile uyumlu değildir?",
+    "options": [
+      "Koşullara bağlı olarak dinlenim zar potansiyeli değişkenlik gösterir.",
+      "Depolarizasyonun oluşumundan hücre içine giren sodyum iyonları sorumludur.",
+      "Eşik potansiyele ulaşmada etkili olan unsurlardan bir tanesi de hücre içine giren kalsiyum iyonlarıdır.",
+      "Aksiyon potansiyelinin ileti hızı yavaştır.",
+      "Eşik potansiyel koşullara bağlı olarak değişir."
+    ],
+    "correctIndex": 1,
+    "explanation": "SA ve AV düğüm gibi yavaş yanıt aksiyon potansiyeli gösteren pacemaker hücrelerinde depolarizasyon fazı (faz 0), hızlı Na⁺ kanallarının değil L-tipi Ca²⁺ kanallarının açılmasıyla hücre içine giren kalsiyum iyonları tarafından oluşturulur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 23"
+  },
+  {
+    "id": "q-2023-2024-024",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 24,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kalp Kası İyon Hareketleri",
+    "stem": "Kalp dokusundaki iyon hareketleri ile ilgili yanlış ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Hücre içine kalsiyum girişinin engellenmesi plato fazını uzatır.",
+      "Beta reseptör agonistleri hücre içine kalsiyum girişini artırır.",
+      "Parasempatik uyarılardaki etkinin görülmesinde sempatik liflerin inhibisyonuna da neden olur.",
+      "Hücre dışı potasyum derişiminin artması membranı depolarize eder.",
+      "Hücre dışı sodyum derişimindeki artış hücre dışına kalsiyum çıkışını kolaylaştırır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Kalp kası aksiyon potansiyelinin plato fazı (faz 2), hücre içine yavaş L-tipi kanallardan Ca²⁺ girişi ile K⁺ çıkışının dengelenmesine bağlıdır. Hücre içine Ca²⁺ girişinin engellenmesi plato fazını uzatmaz, aksine kısaltır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 24"
+  },
+  {
+    "id": "q-2023-2024-025",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 25,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kalbin Otonom Düzenlenmesi",
+    "stem": "Otonom sinir sisteminin kalp dokusundaki etki mekanizmaları ile ilgili yanlış ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Sinoatriyal nodda beta reseptörlerinin uyarılması tuhaf sodyum kanalları üzerinden hücre içine sodyum girişini artırır.",
+      "Sempatik etki sonucu nodal hücrelerin kalsiyuma olan geçirgenliği, geçici kalsiyum kanallarının etkinleşmesi sonucu artar.",
+      "Nodal hücrelerde asetilkolin etkisine bağlı olarak hücreye giren potasyum artar ve membran depolarize olur.",
+      "İstirahat membran potansiyelinin eşik değere ulaşması parasempatik innervasyonun etkinleşmesi ile beraber uzamaya başlar.",
+      "Parasempatik innervasyonun etkinleşmesi eşik değeri depolarize değerlere doğru yönlendirir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Nodal hücrelerde asetilkolin M₂ muskarinik reseptörlerini uyararak K⁺ kanallarını açar ve hücre içine değil hücre dışına K⁺ çıkışını artırır. Bunun sonucunda membran depolarize olmaz, hiperpolarize olur ve kalp hızı yavaşlar.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 25"
+  },
+  {
+    "id": "q-2023-2024-026",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 26,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "EKG Dalgaları ve Aralıkları",
+    "stem": "EKG trasesinde kaydedilen dalgalarla ilgili yanlış ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "PR aralığı atriyum depolarizasyonu ile atriyo-ventriküler iletiyi gösterir.",
+      "Q dalgası V1 ve V2'de görülür ve büyüklüğü ilgili derivasyonlarda R dalgası ile aynı boydadır.",
+      "R dalgası ventrikül depolarizasyonuna karşılık gelen ilk (+) dalgadır.",
+      "QRS dalgası atriyum repolarizasyonu ile eş zamanlı oluşur.",
+      "J noktası QRS dalgasının tamamlandığı ve ST segmentinin başladığı ana karşılık gelir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Normal bir EKG'de V1 ve V2 derivasyonlarında Q dalgası görülmez (genellikle rS paterni izlenir) ve R dalgası ile eşit boyda bir Q dalgası patolojiktir (ör. miyokard enfarktüsü). Diğer seçenekler EKG dalga ve aralıklarının fizyolojik tanımlarını doğru yansıtır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 26"
+  },
+  {
+    "id": "q-2023-2024-027",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 27,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "EKG Derivasyonları",
+    "stem": "EKG kaydındaki derivasyonlarla ilgili aşağıdaki ifadelerden yanlış olanı işaretleyiniz.",
+    "options": [
+      "Kalpte elektriksel aktivitenin daima pozitif kaydedildiği derivasyon sağ bacak derivasyonudur.",
+      "V1 – 6 unipolar derivasyonlardır.",
+      "D I, II ve III derivasyonlarında veriler birbirleri arasındaki potansiyel farkı esas alınarak elde edilir.",
+      "AVR derivasyonunda ağırlıklı olarak negatif dalgalar kaydedilir.",
+      "AVF ve AVL'de elde edilen dalgalar mutlak değer olarak kayda yansır."
+    ],
+    "correctIndex": 0,
+    "explanation": "Sağ bacak elektrodu kayıt yapan aktif bir derivasyon değil, elektriksel gürültüyü azaltmaya yönelik topraklama/referans elektrodudur. Dolayısıyla elektriksel aktivitenin daima pozitif kaydedildiği bir sağ bacak derivasyonu yoktur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 27"
+  },
+  {
+    "id": "q-2023-2024-028",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 28,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Fizyolojik Sinüs Bradikardisi",
+    "stem": "Aşağıdaki koşullardan hangisinde sinüs bradikardisi normal olarak kabul edilebilir?",
+    "options": [
+      "Anemi",
+      "Ateşli hastalık",
+      "Sempatik etkinlikte artış",
+      "Gebelik",
+      "Yıllar boyu uzun mesafe koşu antrenmanı yapmış sporcu"
+    ],
+    "correctIndex": 4,
+    "explanation": "Uzun yıllar dayanıklılık (uzun mesafe koşu gibi) antrenmanı yapmış sporcularda artmış vagal tonus ve yüksek atım hacmi nedeniyle istirahatte sinüs bradikardisi (<60/dk) fizyolojik ve normal olarak kabul edilir. Anemi, ateş, sempatik artış ve gebelik ise taşikardiye eğilim yaratır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 28"
+  },
+  {
+    "id": "q-2023-2024-029",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 29,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "EKG'nin Tanısal Sınırlılıkları",
+    "stem": "Aşağıdaki hastalıkların hangisinde EKG trasesinin analizi tek başına yeterli bulgu vermez?",
+    "options": [
+      "Ritim bozuklukları",
+      "Miyokard perfüzyon bozuklukları",
+      "Bazı plazma elektrolitlerinin derişimindeki değişiklikler.",
+      "Kapak hastalıkları",
+      "Kardiyak vektörün yönelimindeki değişiklikler."
+    ],
+    "correctIndex": 3,
+    "explanation": "EKG ritim bozuklukları, miyokard perfüzyon bozuklukları, elektrolit dengesizlikleri ve elektriksel vektör değişiklikleri hakkında doğrudan değerli bilgiler verir. Ancak kapak hastalıklarının kesin tanı ve değerlendirmesinde tek başına yeterli olmayıp ekokardiyografi ve fizik muayene bulguları gerektirir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 29"
+  },
+  {
+    "id": "q-2023-2024-030",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 30,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kalp Hızının Düzenlenmesi",
+    "stem": "Kalp atım hızının düzenlenmesi konusundaki ifadelerden yanlış olanı işaretleyiniz.",
+    "options": [
+      "Parasempatik uyarıların sonlandırılması kalp atım hızında belirgin bir değişiklik yaratmaz.",
+      "Vagal liflerin etkinleşmesi sonucu etki hızla ortaya çıkar.",
+      "Asetilkolin etkisini hücre içi c-AMP derişimini azaltarak gösterir.",
+      "Sol sempatik gangliyonlardan kalbe ulaşan uyarıların kalp atım sayısı üzerine belirgin bir etkisi yoktur.",
+      "Sempatomimetikler aksiyon potansiyelinin süresini kısaltır."
+    ],
+    "correctIndex": 0,
+    "explanation": "İstirahatte kalp üzerinde belirgin bir vagal (parasempatik) tonus hakimdir. Bu nedenle parasempatik uyarıların sonlandırılması kalp atım hızında belirgin bir artışa yol açar; değişiklik yaratmadığı ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 30"
+  },
+  {
+    "id": "q-2023-2024-031",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 31,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kardiyak Refleksler",
+    "stem": "Kalp atım sayısının düzenlenmesi sürecinde etkinleşen mekanizmalarla ilgili doğru ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Baroreseptör kaynaklı sinyal frekansındaki artış kalp atım sayısını artırır.",
+      "İntravenöz infüzyonunun ilk etkisi Bainbridge refleksini baskılamaktır.",
+      "İnspirasyon sırasında bradikardi oluşur.",
+      "Kalp debisinin artışı kalp atım sayısını azaltıcı etki yapar.",
+      "Hipokapni medüller vagal merkezleri etkileyerek kalp sayısını azaltır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Kalp debisinin artması arteriyel kan basıncını yükselterek baroreseptörleri uyarır ve refleks olarak vagal tonusu artırıp sempatik aktiviteyi baskılayarak kalp atım sayısını azaltır. Diğer seçenekler ters yönlü/yanlış etkiler tanımlar.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 31"
+  },
+  {
+    "id": "q-2023-2024-032",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 32,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kardiyak Döngü Basınçları",
+    "stem": "Kardiyak döngünün aşağıdaki evrelerinden hangisinde atriyum basıncı en yüksek değerine ulaşır?",
+    "options": [
+      "Atriyum sistolü",
+      "Diyastaz evresinin başı",
+      "İzovolümetrik kontraksiyon.",
+      "Mitral kapağın açıldığı an.",
+      "Hızlı ejeksiyon fazı"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kardiyak döngüde atriyum basıncı, atriyumların aktif olarak kasılarak ventrikül doluşuna katkı sağladığı atriyum sistolü sırasında (atriyal basınç eğrisinde a dalgası) en yüksek değerine ulaşır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 32"
+  },
+  {
+    "id": "q-2023-2024-033",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 33,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kardiyak Fonksiyon Eğrisi",
+    "stem": "Kardiyak fonksiyon eğrisinin altındaki alan (eğrinin integrali) aşağıdaki koşullardan hangisinde azalır?",
+    "options": [
+      "Kontraktilitede artma",
+      "Diyastol sonu hacim artışı",
+      "Ön yük artışı",
+      "Hipotansiyon",
+      "Periferik direnç artışı"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kardiyak basınç-hacim/fonksiyon eğrisinin altında kalan alan kalbin yaptığı atım işiyle (integralle) ilişkilidir. Hipotansiyon durumunda geliştirilen basınç düştüğünden eğri altında kalan alan belirgin şekilde azalır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 33"
+  },
+  {
+    "id": "q-2023-2024-034",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 34,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "EKG ve Ventrikül Hacmi",
+    "stem": "Ventrikül kan hacminde herhangi bir değişiklik olmasının beklenmediği an aşağıdakilerden hangisidir?",
+    "options": [
+      "J noktasının oluştuğu an.",
+      "T dalgasının sonlanmasından sonra izleyen P dalgasının oluşum anına kadar geçen süre.",
+      "T dalgasının son anı",
+      "P dalgasının başlangıcıyla Q dalgası arasındaki süre.",
+      "ST aralığı"
+    ],
+    "correctIndex": 2,
+    "explanation": "T dalgasının son anı ventrikül repolarizasyonunun tamamlanıp izovolümetrik gevşemenin başladığı ana (kapakların kapalı olduğu evreye) karşılık gelir. Bu anda ventrikül kan hacminde (sistol sonu hacim) değişiklik beklenmez.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 34"
+  },
+  {
+    "id": "q-2023-2024-035",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 35,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kardiyak Kontraktilite Göstergeleri",
+    "stem": "Aşağıdakilerden hangisi kardiyak kontraktilitesini doğrudan göstermez?",
+    "options": [
+      "Aortada kan hacminin değişimini gösteren eğrinin eğimi.",
+      "Ejeksiyon fraksiyonu",
+      "Sistol sırasında ventrikülden kaydedilen basınç hacim eğrisinin eğimi.",
+      "Kalp debisi",
+      "Atriyum kontraksiyonu ile ventriküle iletilen kan hacmi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Atriyum kontraksiyonu ile ventriküle iletilen kan hacmi ventrikülün kasılma gücünü (kontraktiliteyi) değil, atriyum katkısını ve dolayısıyla ventrikül ön yükünü yansıtır. Ejeksiyon fraksiyonu ve sistolik basınç-hacim eğrisinin eğimi kontraktilite göstergeleridir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 35"
+  },
+  {
+    "id": "q-2023-2024-036",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 36,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kalp Sesleri ve EKG",
+    "stem": "İkinci kalp sesi EKG trasesindeki hangi dalga ile eş zamanlıdır?",
+    "options": [
+      "J noktası",
+      "PR aralığı",
+      "T dalgasının sonu",
+      "QRS dalgası",
+      "ST segmenti"
+    ],
+    "correctIndex": 2,
+    "explanation": "İkinci kalp sesi (S2), aort ve pulmoner semilunar kapakların kapanmasıyla oluşur ve EKG trasesinde yaklaşık olarak T dalgasının sonu ile eş zamanlıdır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 36"
+  },
+  {
+    "id": "q-2023-2024-037",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 37,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Eksitasyon-Kontraksiyon Eşleşmesi",
+    "stem": "Aşağıdaki ifadelerden hangisi kalp kasında eksitasyon - kontraksiyon eşleşmesi sürecinde gözlemlenen etkileşimle uyumlu değildir?",
+    "options": [
+      "Kasılma gücünü belirleyen en önemli unsurlardan bir tanesi sitoplazmadaki kalsiyum derişimidir.",
+      "Plato fazında hücre içine giren kalsiyum sarkoplazmik retikulumdan salgılanan kalsiyum için anahtar rol oynar.",
+      "Fosfolamban molekülünün aktivasyonu sarkoplazmik retikulumdan kalsiyum salgılanmasını artırır.",
+      "Sitoplazmadaki kalsiyumun sarkoplazmik retikuluma geri dönüşü gevşeme sürecinde önemli rol oynar.",
+      "Gevşeme fazında troponin I aktivasyonu etkin rol alır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Fosfolamban, sarkoplazmik retikulum Ca²⁺-ATPaz (SERCA) pompasını baskılayarak gevşemeyi düzenler; Ca²⁺ salınımını artırmaz. Beta-adrenerjik uyarıyla fosforile olduğunda baskılama kalkar ve SR'ye Ca²⁺ geri alımı hızlanır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 37"
+  },
+  {
+    "id": "q-2023-2024-038",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 38,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Miyokard Kuvvet Üretimi",
+    "stem": "Kalp kasılması sırasında gerçekleşen kuvvet üretim sürecine etki eden unsurlarla ilgili doğru ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Ard yükteki artış, her koşulda kuvvet üretim sürecini olumsuz etkiler.",
+      "Ejeksiyon fazında miyokard sarkomer boyu kısalırken gerim de aynı oranda azalır.",
+      "Ard yükteki azalma kontraksiyon hızını yavaşlatır.",
+      "Sempatik aktivite artışı aynı sarkomer boyunda üretilen kuvveti artırır.",
+      "Ön yükteki artış kontraktiliteyi daima olumlu etkiler."
+    ],
+    "correctIndex": 3,
+    "explanation": "Sempatik aktivite artışı cAMP aracılığıyla hücre içi Ca²⁺ girişini ve SR'den salınımını artırarak pozitif inotropik etki oluşturur. Bu nedenle aynı sarkomer boyunda üretilen kasılma kuvveti belirgin biçimde artar.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 38"
+  },
+  {
+    "id": "q-2023-2024-039",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 39,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Arteriyel Kompliyans ve Basınç",
+    "stem": "Aşağıdaki koşullardan hangisinde diyastolik basınç azalma eğilimi gösterir?",
+    "options": [
+      "Kompliyansın azalması",
+      "Direnç artışı",
+      "Kompliyansı sabit bir sistemde atım hacmi artışı",
+      "Ortalama arteriyel basınç artışı",
+      "Egzersiz anı."
+    ],
+    "correctIndex": 0,
+    "explanation": "Büyük arterlerin kompliyansının (elastikliğinin) azalması, sistolde kanın elastik olarak depolanmasını azaltır; bunun sonucunda sistolik basınç yükselirken diyastolde geri tepme azaldığından diyastolik basınç düşme eğilimi gösterir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 39"
+  },
+  {
+    "id": "q-2023-2024-040",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 40,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kan Viskozitesi ve Hemodinami",
+    "stem": "Kanın viskozitesinin dolaşım sistemi üzerine olan etkileriyle ilgili ifadelerden doğru olanı işaretleyiniz.",
+    "options": [
+      "Viskozitedeki artış akımın türbülans akım oluşma olasılığını azaltır.",
+      "Damar çapındaki azalma viskoziteyi artırır.",
+      "Viskozitedeki azalma sıyırma oranını da (shear rate) azaltır",
+      "Kanın viskozitesi plazmadan daha düşüktür.",
+      "Hematokrit değerindeki değişiklikler viskoziteyi etkilemez."
+    ],
+    "correctIndex": 0,
+    "explanation": "Reynolds sayısı (Re = ρvD/η) viskozite ile ters orantılıdır. Bu nedenle kan viskozitesindeki artış Reynolds sayısını düşürerek türbülanslı akım oluşma olasılığını azaltır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 40"
+  },
+  {
+    "id": "q-2023-2024-041",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 41,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kapiller Geçirgenlik ve Difüzyon",
+    "stem": "Kapiller seviyede hemodinami ve difüzyon sürecinin belirleyici unsurları ile ilgili doğru ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Vazodilatasyon kapiller kan akımını azaltır.",
+      "Metabolik aktivitedeki birincil etkisini venöz yapıdaki düz kas dokusunda gösterir.",
+      "Endotel geçirgenliğini belirleyen tek etken damar içi hidrostatik basınçtır.",
+      "Hidrolik iletkenliği en düşük olan kapiller segment santral sinir sisteminde bulunur.",
+      "Endotel doku üzerinde sonlanan otonom nöronlar doku kanlanmasının birincil düzenleme mekanizmasını oluşturur."
+    ],
+    "correctIndex": 3,
+    "explanation": "Santral sinir sistemindeki kapillerler sıkı bağlantılarla kan-beyin bariyerini oluşturduklarından sıvı ve çözünen maddelere karşı geçirgenlikleri ve hidrolik iletkenlikleri diğer dokulara göre en düşüktür.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 41"
+  },
+  {
+    "id": "q-2023-2024-042",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 42,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kapiller Difüzyon Hızı",
+    "stem": "Kapiller seviyede damar dışına sudan sonra en kolay çıkan molekül aşağıdakilerden hangisidir?",
+    "options": [
+      "NaCl",
+      "İnülin",
+      "Hemoglobin",
+      "Glukoz",
+      "Miyoglobin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kapiller endotel porlarından difüzyon molekül büyüklüğü ile ters orantılıdır. Verilen seçenekler arasında en küçük molekül ağırlığına sahip olan NaCl, sudan sonra kapiller duvarını en kolay geçen maddedir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 42"
+  },
+  {
+    "id": "q-2023-2024-043",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 43,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Venöz Dolaşım Özellikleri",
+    "stem": "Venöz dolaşımın genel özellikleri ile uyumlu olmayan ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Transmural basınç değişiklikleri lümenin açıklığını belirgin oranda etkiler.",
+      "Fizyolojik aralıktaki basınç değerlerinde kompliyansı arterlerden daha yüksektir.",
+      "Toraks içi basıncın artışı sağ atriyuma dönen venöz kan miktarını artırır.",
+      "Yapıdaki kapak sistemi kanın tek yönlü hareketine izin verir.",
+      "İskelet kaslarının kontraksiyonu venöz dönüşü kolaylaştırır."
+    ],
+    "correctIndex": 2,
+    "explanation": "İnspirasyon sırasında toraks içi basıncın azalması (daha negatif hale gelmesi) venöz dönüşü artırır. Aksine toraks içi basıncın artışı (ör. ekspirasyon veya Valsalva manevrası) sağ atriyuma dönen venöz kan miktarını azaltır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 43"
+  },
+  {
+    "id": "q-2023-2024-044",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 44,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Arteriyel Kan Basıncı Belirleyicileri",
+    "stem": "Aşağıdaki değişkenlerden hangisi arteriyel kan basıncı üzerine doğrudan etki yapmaz?",
+    "options": [
+      "Kan hacmi",
+      "Damar kompliyansı",
+      "Kalp debisi",
+      "Periferik direnç",
+      "Lenfatik drenaj"
+    ],
+    "correctIndex": 4,
+    "explanation": "Arteriyel kan basıncı doğrudan kan hacmi, damar kompliyansı, kalp debisi ve periferik direnç tarafından belirlenir. Lenfatik drenaj interstisyel sıvıyı uzaklaştırıp uzun dönemde kan hacmine dolaylı katkı sağlar, doğrudan belirleyici değildir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 44"
+  },
+  {
+    "id": "q-2023-2024-045",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 45,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Hemodinamik Direnç ve Türbülans",
+    "stem": "Hemodinamiye etki eden unsurlarla ilgili yanlış ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Damar yarıçapındaki artış direncin azalmasına neden olur.",
+      "Damar segmentinin uzaması direncin artmasına yol açar.",
+      "Reynolds sayısının artışı kan akışını kolaylaştırır.",
+      "Arteriyo – venöz basınç farkı debiyi belirlemede önemlidir.",
+      "Plazmanın belirli basınç altındaki akım hızı tam kandan daha fazladır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Reynolds sayısının artışı akımın laminer akımdan türbülanslı akıma kayma eğilimini gösterir. Türbülans sürtünme ve enerji kaybını artırarak kan akışını kolaylaştırmaz, zorlaştırır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 45"
+  },
+  {
+    "id": "q-2023-2024-046",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 46,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Miyokard Kasılma Gücü",
+    "stem": "Aşağıdaki koşullardan hangisinde miyokardın kasılma gücü artar?",
+    "options": [
+      "Hücre dışı kalsiyum derişiminin azalması",
+      "Hücre zarındaki sodyum – potasyum pompasının aktivitesinde baskılanma.",
+      "Miyokard dokusunda anaerobik metabolizmanın etkinleşmesi",
+      "AMP miktarında azalma",
+      "Ön yükün azalması"
+    ],
+    "correctIndex": 1,
+    "explanation": "Na⁺/K⁺-ATPaz pompasının baskılanması hücre içi Na⁺ derişimini artırarak Na⁺/Ca²⁺ değiştiricisinin Ca²⁺ çıkışını azaltır. Sonuçta hücre içi Ca²⁺ düzeyi yükselir ve miyokardın kasılma gücü artar (pozitif inotropi).",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 46"
+  },
+  {
+    "id": "q-2023-2024-047",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 47,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Ventrikül Ön Yükü",
+    "stem": "Aşağıdaki koşullardan hangisinde ön yük olumsuz etkilenir?",
+    "options": [
+      "Atriyumların güçlü kontraksiyonu",
+      "Venöz dilatasyon",
+      "Negatif göğüs içi basıncın derinleşmesi (daha negatif olması)",
+      "Transfüzyon",
+      "Egzersiz"
+    ],
+    "correctIndex": 1,
+    "explanation": "Venöz dilatasyon kanın periferik venlerde göllenmesine (kapasitans artışı) ve kalbe dönen venöz dönüşün azalmasına neden olur. Bunun sonucunda ventrikül diyastol sonu hacmi, yani ön yük olumsuz etkilenir (azalır).",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 47"
+  },
+  {
+    "id": "q-2023-2024-048",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 48,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Beta Adrenerjik Kardiyak Etkiler",
+    "stem": "Beta adrenerjik reseptörlerin uyarılması kalp dokusunda hangi etkiyi yapmaz?",
+    "options": [
+      "L tipi (uzun süre aktif kalan) kalsiyum kanallarını açar.",
+      "Sarkoplazmik retikulumdan kalsiyum geri alımını baskılar.",
+      "Kontraksiyon süresini kısaltır.",
+      "Kalsiyum ile uyarılmış kalsiyum salınımını artırır.",
+      "Troponin I'yi aktifleştirerek troponinden kalsiyum uzaklaştırılmasını hızlandırır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Beta-adrenerjik reseptör uyarılması fosfolambanı fosforilleyerek SERCA pompasının inhibisyonunu kaldırır ve sarkoplazmik retikuluma kalsiyum geri alımını baskılamaz, aksine hızlandırır (pozitif lusitropik etki).",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 48"
+  },
+  {
+    "id": "q-2023-2024-049",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 49,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kalp Debisi Dengesi",
+    "stem": "Kalp debisini belirleyen temel fiziksel ilişki aşağıdakilerden hangisidir?",
+    "options": [
+      "Kardiyak ve vasküler fonksiyon eğrilerinin kesişim noktası.",
+      "Kapiller içi basınç",
+      "Doku düzeyindeki potasyum derişimi",
+      "Perifer dokuda interstisyel pH değişiklikleri",
+      "Doku sıcaklığı"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dengeli bir dolaşım sisteminde kalp debisi ve sağ atriyum basıncı, kardiyak fonksiyon (Starling) eğrisi ile vasküler fonksiyon (venöz dönüş) eğrisinin kesişim noktası tarafından belirlenir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 49"
+  },
+  {
+    "id": "q-2023-2024-050",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 50,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Kan Basıncı Düzenlenmesi",
+    "stem": "Kan basıncının düzenlenme mekanizmalarıyla uyumlu olmayan ifade aşağıdakilerden hangisidir?",
+    "options": [
+      "Kan basıncı artışı baroreseptörlerden birim zamanda çıkan uyarı sayısını artırır.",
+      "Baroreseptörler kardiyak döngü sırasındaki basınç değişikliklerine ortalama kan basıncından daha duyarlıdır.",
+      "Kafa içi basınç artışı arteriyel kan basıncını artırır.",
+      "Sağ atriyum gerimindeki artış atriyal natriüretik peptid salgılanmasını baskılar.",
+      "Arter kanı oksijen parsiyel basıncındaki belirgin azalma kan basıncının düşmesine neden olur."
+    ],
+    "correctIndex": 3,
+    "explanation": "Sağ atriyum duvarının gerilmesi atriyal natriüretik peptid (ANP) salgılanmasını baskılamaz, aksine uyararak natriürez, diürez ve vazodilatasyon yoluyla kan basıncını düşürür. Diğer ifadeler kan basıncı düzenleme mekanizmalarıyla uyumludur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 50"
+  },
+  {
+    "id": "q-2023-2024-051",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 51,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Solunum Yolları Dallanması",
+    "stem": "Aşağıdaki ifadelerden doğru olanı işaretleyiniz.",
+    "options": [
+      "Havayollarında kıkırdak dokunun bulunmadığı tüm bölgeler \"terminal respiratuvar birim\" olarak adlandırılmaktadır",
+      "Havayollarında alveolar yapılar 20. dallanmadan sonra görülmeye başlar ve \"alveoler kanal\" ve \"alveoler kese\" olarak adlandırılır",
+      "Sadece gaz iletiminden sorumlu havayolları, trakeadan sonraki 18. dallanmaya kadar görülür",
+      "Alveol kapillerleri 16. dallanmadan sonra görülmeye başlar",
+      "Havayollarında \"terminal bronşiol\" ifadesi, alveoler ölü boşluğun olduğu bölgeleri tanımlamaktadır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Solunum yollarının ilk 16 dallanması iletim zonunu oluşturur (16. dallanma terminal bronşiyoldür). 16. dallanmadan sonra (17. dallanmadan itibaren) respiratuvar bronşiyollerle birlikte alveoller ve alveol kapillerleri görülmeye başlar.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 51"
+  },
+  {
+    "id": "q-2023-2024-052",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 52,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Rezidüel Hacim Ölçümü",
+    "stem": "Aşağıdaki ölçüm yöntemlerinin hangisi ile akciğerlerdeki rezidüel hacim ölçülebilir?",
+    "options": [
+      "Helyum dilüsyon metodu",
+      "Basit spirometre",
+      "Zorlu vital kapasite testi",
+      "Tek nefes azot analiz testi",
+      "Bohr metodu ile VD/VT hesaplanması"
+    ],
+    "correctIndex": 0,
+    "explanation": "Basit spirometre ile akciğerlerden dışarı çıkarılamayan rezidüel hacim (RH) ve onu içeren kapasiteler (FRK, TAK) ölçülemez. Rezidüel hacim helyum dilüsyon metodu, azot yıkanması veya vücut pletismografisi ile ölçülebilir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 52"
+  },
+  {
+    "id": "q-2023-2024-053",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 53,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Akciğer Statik Kompliyansı",
+    "stem": "Aşağıdaki değişkenlerden hangisi ya da hangileri akciğerin statik kompliyansının belirleyicisidir?\n1. Hava yolu yarıçapı\n2. Yüzey gerilimi\n3. Hava akım hızı\n4. Elastik lifler\n5. Rezidüel hacim",
+    "options": [
+      "1, 2",
+      "2, 4",
+      "2, 3, 4",
+      "1, 2, 3, 4",
+      "1, 2, 3, 4, 5"
+    ],
+    "correctIndex": 1,
+    "explanation": "Akciğerin statik kompliyansı hava akımının olmadığı dengede ölçüldüğünden, hava yolu yarıçapı ve hava akım hızından bağımsızdır; esas olarak alveoler yüzey gerilimi ve parankimdeki elastik liflerin özellikleriyle belirlenir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 53"
+  },
+  {
+    "id": "q-2023-2024-054",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 54,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Fonksiyonel Rezidüel Kapasite",
+    "stem": "Aşağıdaki akciğer hacimlerinin hangisinde akciğerin elastik geri çekilme kuvveti, göğüs kafesinin genişleme kuvveti ile dengelenmiş durumdadır?",
+    "options": [
+      "Minimal akciğer hacmi",
+      "Rezidüel hacim",
+      "Fonksiyonel rezidüel kapasite",
+      "İnspirasyon kapasitesi",
+      "Total akciğer kapasitesi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Normal pasif bir ekspirasyonun sonunda ulaşılan fonksiyonel rezidüel kapasitede (FRK), akciğerin içe doğru elastik geri çekilme kuvveti göğüs kafesinin dışa doğru genişleme kuvveti ile dengededir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 54"
+  },
+  {
+    "id": "q-2023-2024-055",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 55,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Havayolu Direnci Düzenlenmesi",
+    "stem": "Aşağıdaki moleküllerden hangisinin havayolları üzerine olan etkisi diğerlerinden farklıdır?",
+    "options": [
+      "Asetilkolin",
+      "Düşük akciğer hacimlerinde solunum",
+      "Histamin",
+      "Lökotrien C₄ (LTC₄)",
+      "Epinefrin"
+    ],
+    "correctIndex": 4,
+    "explanation": "Asetilkolin, histamin, LTC₄ ve düşük akciğer hacimleri bronkokonstriksiyon yaparak havayolu direncini artırırken, epinefrin β₂-adrenerjik reseptörler üzerinden bronkodilatasyona neden olarak havayollarını genişletir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 55"
+  },
+  {
+    "id": "q-2023-2024-056",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 56,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Solunum Döngüsü Basınçları",
+    "stem": "Tidal hacimde gerçekleşen bir solunum döngüsü ile ilgili olarak aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Şiddetli ekspirasyon ile akciğer hacmi rezidüel hacme kadar inebilir",
+      "Transpulmoner basınç, en düşük değerine inspirasyonun ortasında ulaşır",
+      "İntraplevral basınç, inspirasyonun başlamasıyla birlikte transpulmoner basınçtan daha negatif olur",
+      "Alveoler basınç en negatif değerine inspirasyonun ortasında, en pozitif değerine ekspirasyonun ortasında ulaşır",
+      "Akım hızı, hacim artışı ile birlikte doğrusal olarak değişim gösterir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Transpulmoner basınç (P_alv − P_ip) akciğerleri açık tutan pozitif basınçtır; inspirasyonun başlamasıyla göğüs kafesi genişlediğinde intraplevral basınç daha da negatif hale gelir ve transpulmoner basınçtan daha negatif olur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 56"
+  },
+  {
+    "id": "q-2023-2024-057",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 57,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Oksihemoglobin Eğrisi Kayması",
+    "stem": "Aşağıdaki durumlardan hangisinde hemoglobinin oksijene olan afinitesinde artıştan bahsedilebilir?",
+    "options": [
+      "pH azalması",
+      "Sıcaklık artışı",
+      "2,3-difosfogliserat derişiminde artış",
+      "Hiperventilasyon",
+      "Hemoglobin derişiminde artış"
+    ],
+    "correctIndex": 3,
+    "explanation": "Hiperventilasyon PaCO₂'yi düşürüp kan pH'sını yükseltir (alkaloz); bu durum Bohr etkisinin tersine oksihemoglobin dissosiyasyon eğrisini sola kaydırarak hemoglobinin oksijene afinitesini artırır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 57"
+  },
+  {
+    "id": "q-2023-2024-058",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 58,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Asit-Baz Bozuklukları Analizi",
+    "stem": "Verilmiş olan arter kan gazı sonuçları değerlendirildiğinde aşağıdakilerden hangisi söylenebilir? (pH: 7.36, PaCO₂: 55 mmHg, HCO₃⁻: 30 mEq/L)",
+    "options": [
+      "Kompanse respiratuvar asidoz",
+      "Dekompanse respiratuvar asidoz",
+      "Akut respiratuvar asidoz",
+      "Kısmi kompanse metabolik asidoz",
+      "Kısmi kompanse metabolik alkaloz"
+    ],
+    "correctIndex": 0,
+    "explanation": "PaCO₂'nin yüksek olması (55 mmHg) primer respiratuvar asidozu, HCO₃⁻ düzeyinin yükselmiş olması (30 mEq/L) ise böbrek kompansasyonunu gösterir. pH'nın normal sınırlar içine (7,36) dönmüş olması kompanse respiratuvar asidoza işaret eder.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 58"
+  },
+  {
+    "id": "q-2023-2024-059",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 59,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Egzersizde Solunum Kontrolü",
+    "stem": "Aşağıdaki durumlardan hangisi yüksek şiddetli egzersizde solunum hızındaki artışın temel sorumlusudur?",
+    "options": [
+      "Doku sıcaklığının artması",
+      "Periferik kemoreseptörlere daha az oksijen taşınması",
+      "Santral kemoreseptörlerin artan CO₂ tarafından uyarılması",
+      "Santral kemoreseptörlerin artan H⁺ tarafından uyarılması",
+      "Ekstremite kaynaklı proprioseptörlerin solunum merkezini uyarması"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kitapçık yanıt anahtarına göre yüksek şiddetli egzersizde solunum artışının temel uyaranı, artan CO₂'nin santral kemoreseptörleri uyarmasıdır. CO₂ kan-beyin bariyerini kolayca geçerek solunum merkezinin güçlü kimyasal uyarılmasını sağlar.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 59"
+  },
+  {
+    "id": "q-2023-2024-060",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 60,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Pulmoner Dolaşım Zonları",
+    "stem": "Pulmoner dolaşım ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "options": [
+      "Akciğerin apeksinin perfüzyonunun daha düşük olmasının nedeni yerçekimi etkisidir",
+      "Sistemik dolaşımda vazokonstrüktör etki oluşturan histamin, pulmoner damarlarda vazodilatasyona neden olur",
+      "Yüksek akciğer hacimlerinde pulmoner vasküler direncin artmasının nedeni ekstra alveoler damarların daralmasıdır",
+      "Akciğerin orta bölümlerindeki kan akımı, alveol kapillerlerinin arter ucu ile alveoler basınç farkı tarafından belirlenir",
+      "Normal bir inspirasyonun sonunda pulmoner vasküler direnç en düşük seviyesine iner"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ayakta duran kişide akciğerin orta bölümlerinde (West Zon 2) alveoler basınç venöz basınçtan yüksek olduğundan kan akımı, pulmoner kapillerin arter ucu basıncı ile alveoler basınç arasındaki fark (Pa − PA) tarafından belirlenir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 60"
+  },
+  {
+    "id": "q-2023-2024-061",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 61,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Fizyoloji",
+    "topic": "Ventilasyon Perfüzyon Oranı",
+    "stem": "Aşağıdaki seçeneklerden hangisine ait olan akciğer segmentinin ventilasyon perfüzyon oranı 1'e en yakındır?",
+    "options": [
+      "PO₂: 83 ve PCO₂: 42",
+      "PO₂: 100 ve PCO₂: 40",
+      "PO₂: 60 ve PCO₂: 60",
+      "PO₂: 134 ve PCO₂: 25",
+      "PO₂: 120 ve PCO₂: 47"
+    ],
+    "correctIndex": 1,
+    "explanation": "Normal ventilasyon/perfüzyon (V/Q) oranı yaklaşık 0,8–1 civarında olan akciğer segmentinde alveoler ve arteriyel kısmi gaz basınçları tipik olarak PO₂ ≈ 100 mmHg ve PCO₂ ≈ 40 mmHg düzeyindedir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 61"
+  },
+  {
+    "id": "q-2023-2024-062",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 62,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyokimya",
+    "topic": "Serum Ozmolal Açık",
+    "stem": "Bir hastanın ölçülen ozmolalitesi (320 mOsm/kg) ile hesaplanan ozmolalitesi (280 mOsm/kg) arasında 40 mOsm/kg fark çıkması aşağıdakilerden hangisi ile açıklanamaz?",
+    "options": [
+      "Kan etanol düzeyinin yüksekliği",
+      "Kan üre azotunun yüksekliği",
+      "Kan metanol düzeyinin yüksekliği",
+      "Kan laktat düzeyinin yüksekliği",
+      "Kan keton cisimcikleri düzeyinin yüksekliği"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hesaplanan serum ozmolalitesi formülünde (2[Na⁺] + glukoz/18 + BUN/2,8) üre azotu (BUN) zaten yer alır. Bu nedenle BUN yüksekliği ölçülen ve hesaplanan ozmolaliteyi eşit oranda artırdığından ozmolal açığı açıklamaz.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 62"
+  },
+  {
+    "id": "q-2023-2024-063",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 63,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyokimya",
+    "topic": "Henderson-Hasselbalch Hesabı",
+    "stem": "Bir hastada plazma HCO₃⁻ = 18 mmHg, pO₂ = 80 mmHg ve pCO₂ = 60 mmHg ise kan pH'sı kaçtır? (pKa = 6.1; log 2 = 0.3; log 6 = 0.78; log 10 = 1; log 20 = 1.3; log 0.1 = -1; log 0.3 = -0.5)",
+    "options": [
+      "6.1",
+      "6.6",
+      "7.1",
+      "7.4",
+      "7.9"
+    ],
+    "correctIndex": 2,
+    "explanation": "Henderson-Hasselbalch denklemine göre pH = pKa + log([HCO₃⁻] / (0,03 × pCO₂)) = 6,1 + log(18 / (0,03 × 60)) = 6,1 + log(10) = 6,1 + 1 = 7,1 bulunur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 63"
+  },
+  {
+    "id": "q-2023-2024-064",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 64,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyokimya",
+    "topic": "Anyon ve Ozmolal Açık",
+    "stem": "Hastada yapılan laboratuvar sonuçlarına göre Glukoz: 180 mg/dl; Kan üre azotu (BUN): 28 mg/dl; Sodyum: 140 mmol/L; Klor: 105 mmol/L ve HCO₃⁻: 25 mmol/L olarak bulunmuştur. Hastada serum ozmolalitesi ise 350 mOsm/kg olarak ölçülmüştür. Buna göre aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Hastada ozmolal açık 15 mmol/L dir.",
+      "Ölçülen ozmolalite hesaplanana göre daha düşüktür.",
+      "Anyon açığı 39 mmol/L dir.",
+      "Anyon açığı normaldir.",
+      "Hastada metabolik alkaloz vardır."
+    ],
+    "correctIndex": 3,
+    "explanation": "Hesaplanan ozmolalite 2×140 + 180/18 + 28/2,8 = 300 mOsm/kg olup ozmolal açık 50 mOsm/kg'dır. Anyon açığı ise [Na⁺] − ([Cl⁻] + [HCO₃⁻]) = 140 − (105 + 25) = 10 mmol/L olup normal aralıktadır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 64"
+  },
+  {
+    "id": "q-2023-2024-065",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 65,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Mikobakteri Genel Özellikleri",
+    "stem": "Mikobakterilerle ilgili olarak aşağıdaki ifadelere göre hangisi doğrudur?\nI. Patojen türlerin üreme süreleri daha kısa.\nII. Üreme ısıları daha sınırlı.\nIII. Asit-alkole dirençleri daha az.",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "Yalnız I, II",
+      "I, II, III"
+    ],
+    "correctIndex": 1,
+    "explanation": "Patojen mikobakteriler saprofit türlere göre daha yavaş ürer, üreme ısı aralıkları daha sınırlıdır ve hücre duvarlarındaki mikolik asit zenginliği nedeniyle asit-alkole dirençleri daha fazladır. Dolayısıyla yalnız II doğrudur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 65"
+  },
+  {
+    "id": "q-2023-2024-066",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 66,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Mycobacterium Tuberculosis Özellikleri",
+    "stem": "M. tuberculosis ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Bölünme süreleri 12-18 saat",
+      "Sporsuz",
+      "Hareketsiz",
+      "Lowenstein-Jensen'de R tipi koloni yapar.",
+      "Anaerob"
+    ],
+    "correctIndex": 4,
+    "explanation": "Mycobacterium tuberculosis anaerob değil, zorunlu aerob bir bakteridir. Hareketsiz, sporsuz, bölünme süresi 12–18 saat olan ve Lowenstein-Jensen besiyerinde R tipi koloni oluşturan bir basildir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 66"
+  },
+  {
+    "id": "q-2023-2024-067",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 67,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Corynebacterium Diphtheriae",
+    "stem": "C. diphtheriae ile ilgili aşağıdaki ifadelere göre hangisi doğrudur?\nI. Gram pozitif\nII. Sporsuz\nIII. Endotoksini ile hastalığı oluşturur.",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "Yalnız I, II",
+      "I, II, III"
+    ],
+    "correctIndex": 3,
+    "explanation": "Corynebacterium diphtheriae Gram pozitif ve sporsuz bir basildir. Hastalığı endotoksinle değil, faj tarafından kodlanan güçlü difteri ekzotoksini (protein sentezi inhibitörü) ile oluşturur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 67"
+  },
+  {
+    "id": "q-2023-2024-068",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 68,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Pseudomonas Pigment Özellikleri",
+    "stem": "P. aeruginosa ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Gram negatif",
+      "Hareketli",
+      "Oksidaz pozitif",
+      "Kanlı besiyerinde yeşil hemoliz yapar.",
+      "En sık görülen pigment piyorubin'dir."
+    ],
+    "correctIndex": 4,
+    "explanation": "Pseudomonas aeruginosa'nın ürettiği en sık ve en karakteristik pigment piyorubin (kırmızı) değil, mavi-yeşil renk veren piyosiyanindir. Gram negatif, hareketli ve oksidaz pozitif bir bakteridir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 68"
+  },
+  {
+    "id": "q-2023-2024-069",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 69,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Pseudomonas Aeruginosa Sınıflaması",
+    "stem": "P. aeruginosa ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "options": [
+      "Enterobakteriler grubuna aittir.",
+      "Antibiyotiklere direnç geliştirebilme potansiyelindedir.",
+      "Hastane ortamında yaygın bulunur.",
+      "Fırsatçı patojendir.",
+      "Besiyerinde pigment oluşturma önemli özelliklerindendir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Pseudomonas aeruginosa fermente etmeyen bir Gram negatif basil olup Enterobacterales (Enterobakteriler) grubuna değil Pseudomonadaceae ailesine aittir. Hastane enfeksiyonlarında sık görülen fırsatçı bir patojendir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 69"
+  },
+  {
+    "id": "q-2023-2024-070",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 70,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Neonatal Tetanoz Kliniği",
+    "stem": "Neonatal tetanozun ilk klinik bulgusu aşağıdakilerden hangisidir?",
+    "options": [
+      "Emme güçlüğü",
+      "Kusma",
+      "Opistotonus",
+      "Konvülzyon",
+      "Ateş"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yenidoğan (neonatal) tetanozunda genellikle doğumdan 3–14 gün sonra ortaya çıkan ilk ve en tipik klinik bulgu, masseter kas spazmına (trismus) bağlı emme güçlüğü ve beslenememedir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 70"
+  },
+  {
+    "id": "q-2023-2024-071",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 71,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Clostridium Difficile Tanısı",
+    "stem": "Clostridium difficile'nin laboratuvar tanısında “altın standart” yöntem hangisidir?",
+    "options": [
+      "Hücre kültüründe sitotoksisite testi (CdB ölçümü)",
+      "PCR ile toksin genlerinin gösterilmesi",
+      "Kan kültürü",
+      "Serum örneğinde etkene özgül antikor yoktur",
+      "Dışkı örneğinde antijenlerin araştırılması"
+    ],
+    "correctIndex": 0,
+    "explanation": "Clostridium (Clostridioides) difficile tanısında klasik altın standart laboratuvar yöntemi, dışkı örneğinde özellikle toksin B'nin (TcdB) etkisini saptayan hücre kültüründe sitotoksisite testidir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 71"
+  },
+  {
+    "id": "q-2023-2024-072",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 72,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Clostridium Perfringens Enfeksiyonları",
+    "stem": "Hem gazlı gangren hem de gastroenterite sebep olan bakteri aşağıdakilerden hangisidir?",
+    "options": [
+      "Clostridium novyi",
+      "Clostridium difficile",
+      "Clostridium perfringens",
+      "Clostridium tetani",
+      "Clostridium botulinum"
+    ],
+    "correctIndex": 2,
+    "explanation": "Clostridium perfringens alfa toksin (lesitinaz) aracılığıyla gazlı gangrene (miyonekroz), enterotoksin aracılığıyla da besin zehirlenmesi ve gastroenterite yol açan sporlu, anaerob bir basildir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 72"
+  },
+  {
+    "id": "q-2023-2024-073",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 73,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Tularemi Klinik Tanısı",
+    "stem": "34 yaşındaki erkek hasta, koltuk altında ağrılı bir şişlik fark ederek Tıp Fakültesi Hastanesine başvurmuştur. Öyküsünden, yüksek ateş, kas ve baş ağrılarının olduğu ve sık sık tavşan avına gittiği öğreniliyor. Fizik muayenede deriye fistülize olmuş yaklaşık 5 cm çapında lenfadenopati belirlenmiştir. Bu hastada en olası etken hangisidir?",
+    "options": [
+      "Bacillus anthracis",
+      "Brucella melitensis",
+      "Francisella tularensis",
+      "Salmonella typhi",
+      "Staphylococcus aureus"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tavşan avcılığı öyküsü, yüksek ateş ve deriye fistülize olan ağrılı büyük lenfadenopati tipik olarak Francisella tularensis'in etken olduğu tularemiyi (ülseroglandüler/glandüler form) düşündürür.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 73"
+  },
+  {
+    "id": "q-2023-2024-074",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 74,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Tularemi Klinik Şekilleri",
+    "stem": "Tulareminin en sık görülen klinik şekli aşağıdakilerden hangisidir?",
+    "options": [
+      "Pnömoni",
+      "Ülseroglandüler",
+      "Orofaringeyal",
+      "Oküloglandüler",
+      "Tifoidal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Francisella tularensis'in etken olduğu tulareminin dünyada en sık görülen klinik şekli, bulaş bölgesindeki cilt ülseri ve bölgesel ağrılı lenfadenopati ile seyreden ülseroglandüler formdur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 74"
+  },
+  {
+    "id": "q-2023-2024-075",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 75,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Acinetobacter Özellikleri",
+    "stem": "Acinetobacter spp. ile ilgili olarak hangisi yanlıştır?",
+    "options": [
+      "Kısa, kalın, Gram negatif kokobasil",
+      "Acinetobacter kelimesi; latince hareketsiz anlamına gelen 'akinetos' kelimesinden köken almaktadır.",
+      "Acinetobacter baumannii en önemli türdür.",
+      "Cansız yüzeylerde, nemli veya kuru ortamda yaşayamaz, kısa sürede ölürler.",
+      "Acinetobacter türleri, özellikle pozitif kan kültür şişelerinden hazırlanan direkt yaymalarda, bazen ''zor dekolorize'' olurlar, Gram-pozitif kok görünümü ortaya çıkabilir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acinetobacter türleri çevresel koşullara oldukça dayanıklıdır ve hastane ortamında hem nemli hem kuru cansız yüzeylerde uzun süre canlı kalarak nozokomiyal enfeksiyonlara neden olabilir. Kısa sürede öldükleri ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 75"
+  },
+  {
+    "id": "q-2023-2024-076",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 76,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Haemophilus Üreme Özellikleri",
+    "stem": "Haemophilus spp. ile ilgili eşleştirmelerden hangisi yanlıştır?",
+    "options": [
+      "Haemophilus aegyptius - Pürülan konjunktivit",
+      "Haemophilus influenzae - Kanlı agarda üreme",
+      "Haemophilus influenzae - Menenjit",
+      "Satellit/süt anne fenomeni - Staphylococcus aureus, kolonilerini çevreleyen Haemophilus influenzae'nın üremesi için gereken büyüme faktörlerini sağlar.",
+      "Haemophilus influenzae - poliribozil ribitol fosfat (PRP) yapısında kapsül"
+    ],
+    "correctIndex": 1,
+    "explanation": "Haemophilus influenzae üremesi için hem X (hemin) hem V (NAD) faktörüne gereksinim duyar; bu nedenle standart kanlı agarda üremez, çikolatamsı agarda veya Staphylococcus aureus çevresinde satellit fenomeniyle ürer.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 76"
+  },
+  {
+    "id": "q-2023-2024-077",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 77,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Anaerob Gram Negatifler",
+    "stem": "Klinik örneklerde en sık karşılaşılan ''sporsuz anaerobik gram negatif bakteri'' hangisidir?",
+    "options": [
+      "Bacteroides",
+      "Prevotella",
+      "Porphyromonas",
+      "Fusobacterium",
+      "Veillonella"
+    ],
+    "correctIndex": 0,
+    "explanation": "Klinik örneklerden (özellikle karın içi enfeksiyon ve apselerden) en sık izole edilen sporsuz, anaerobik Gram negatif basil Bacteroides (başta B. fragilis) cinsidir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 77"
+  },
+  {
+    "id": "q-2023-2024-078",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 78,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Bruselloz Tanı Kriterleri",
+    "stem": "''Brucella spp.'' ile ilgili olarak hangisi yanlıştır?",
+    "options": [
+      "Brusella bir zoonozdur.",
+      "Kontamine süt ve ürünleri enfeksiyon için önemli kaynaktır.",
+      "Tüp Aglütinasyon Testi (TAT) ile ≥ 1/40 tek bir titre tanı koydurucu ve anlamlıdır.",
+      "Laboratuvar çalışanlarına kolaylıkla bulaşabilmektedir.",
+      "Basit besiyerinde, 48 saatten itibaren yüzeyden kabarık, şeffaf, konveks, parlak koloniler oluşturur."
+    ],
+    "correctIndex": 2,
+    "explanation": "Bruselloz tanısında Standart Tüp Aglütinasyon Testi (TAT / Wright) için endemik bölgelerde tek serum örneğinde genellikle ≥ 1/160 (veya titrede 4 kat artış) anlamlı ve tanı koydurucu kabul edilir; ≥ 1/40 titre yeterli değildir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 78"
+  },
+  {
+    "id": "q-2023-2024-079",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 79,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Mikrobiyoloji",
+    "topic": "Bacillus Spor Özellikleri",
+    "stem": "Bacillus spp. ile ilgili olarak hangisi yanlıştır?",
+    "options": [
+      "Sporlu, Gram pozitif basil",
+      "Sporları, şişkinlik, kabartı yapmaz, bakterinin şeklini bozmaz.",
+      "Bacillus anthracis, Şarbon'a neden olur",
+      "cereus, gastrointestinal enfeksiyonlara neden olur.",
+      "Sporları çevre şartlarına duyarlıdır. Sporları ısı, kuruluk, düşük ve yüksek pH, tuzlu ortam ve dezenfektan maddelere, vejetatif şekillerinden daha duyarlıdır."
+    ],
+    "correctIndex": 4,
+    "explanation": "Bacillus türlerinin sporları vejetatif şekillerine göre ısıya, kuruluğa, aşırı pH değerlerine, tuzlu ortama ve dezenfektanlara çok daha dirençlidir. Duyarlı oldukları ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 79"
+  },
+  {
+    "id": "q-2023-2024-080",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 80,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Plasmodium Falciparum Morfolojisi",
+    "stem": "Eritrositer şizogoni evrim süresi 36-48 saatte görülebilen, gametositleri eritrositler içinde muz şeklinde bulunan parazit aşağıdakilerden hangisidir?",
+    "options": [
+      "Wuchereria bancrofti",
+      "Brugia malayi",
+      "Trypanosoma rhodesiense",
+      "Plasmodium falciparum",
+      "(Tarama kenarında kesilmiş - okunamadı)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Eritrositer şizogoni süresinin 36–48 saat olması ve periferik kanda muz/hilal şeklinde gametositlerin görülmesi Plasmodium falciparum için tipiktir. (Not: E şıkkı tarama sırasında sayfa alt kenarında kesildiği için okunamamıştır.)",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 80"
+  },
+  {
+    "id": "q-2023-2024-081",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 81,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Amastigot Evresi Parazitler",
+    "stem": "Yaşam döngüsünde Amastigot evrim dönemi bulunduran parazit çifti aşağıdakilerden hangisidir?",
+    "options": [
+      "Leishmania donovani - Trypanosoma cruzi",
+      "Plasmodium vivax - Leishmania infantum",
+      "Trypanosoma cruzi - Toxoplasma gondii",
+      "Trypanosoma rhodesiense - Toxoplasma gondii",
+      "Plasmodium falciparum - Trypanosoma cruzi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hem Leishmania donovani (makrofajlarda) hem de Trypanosoma cruzi (kalp ve diğer doku hücrelerinde) yaşam döngülerinde hücre içi amastigot evrim dönemi bulundurur. Afrika tripanozomları ve Plasmodium türlerinde amastigot evresi yoktur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 81"
+  },
+  {
+    "id": "q-2023-2024-082",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 82,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Toxoplasma Bulaş Evreleri",
+    "stem": "Aşağıdakilerden hangi ikisi Toxoplasma gondii'nin insan için enfektif olan evrim dönemleridir?",
+    "options": [
+      "Mikrofilaria - serkarya",
+      "Mirasidyum - tripomastigot",
+      "Ookist - bradizoit",
+      "Serkarya - promastigot",
+      "Mirasidyum - amastigot"
+    ],
+    "correctIndex": 2,
+    "explanation": "Toxoplasma gondii insanlara başlıca kedi dışkısı kaynaklı olgun (sporlu) ookistlerin ve az pişmiş etlerdeki doku kistleri içinde yer alan bradizoitlerin ağız yoluyla alınmasıyla bulaşır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 82"
+  },
+  {
+    "id": "q-2023-2024-083",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 83,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Yalancı Parazitlik Etkenleri",
+    "stem": "Aşağıdaki parazit çiftinin hangisi yalancı parazitlikten sorumludur?",
+    "options": [
+      "Dracunculus medinensis - Fasciola hepatica",
+      "Fasciola hepatica - Dicrocoelium dendriticum",
+      "Brugia malayi - Dicrocoelium dendriticum",
+      "Toxocara canis - Dracunculus medinensis",
+      "Wuchereria bancrofti - Fasciola hepatica"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fasciola hepatica ve Dicrocoelium dendriticum enfekte hayvan karaciğerinin yenilmesi sonucu gerçek enfeksiyon olmadan yumurtaların dışkıda görülmesiyle yalancı parazitliğe (spurious enfeksiyon) yol açabilir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 83"
+  },
+  {
+    "id": "q-2023-2024-084",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 84,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Filariasis Laboratuvar Tanısı",
+    "stem": "Tanısında kanda mikrofilaryaları aranan parazit hangisidir?",
+    "options": [
+      "Dicrocoelium dendriticum",
+      "Schistosoma haematobium",
+      "Wuchereria bancrofti",
+      "Toxocara canis",
+      "Fasciola hepatica"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lenfatik filariasis etkeni olan Wuchereria bancrofti'nin tanısında, özellikle gece alınan periferik kan yaymalarında kılıflı mikrofilaryaların görülmesi temel yöntemdir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 84"
+  },
+  {
+    "id": "q-2023-2024-085",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 85,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Paragonimus Westermani Tanısı",
+    "stem": "İnsanda erişkini akciğere yerleşen, kanlı paslı görünümlü balgama neden olan, balgamda yumurtalarının görülmesi ile tanısı yapılan parazit hangisidir?",
+    "options": [
+      "Dracunculus medinensis",
+      "Brugia malayi",
+      "Paragonimus westermani",
+      "Wuchereria bancrofti",
+      "Toxocara canis"
+    ],
+    "correctIndex": 2,
+    "explanation": "Paragonimus westermani (akciğer trematodu) insan akciğerine yerleşerek kanlı-paslı balgam (hemoptizi) oluşturur ve tanısı balgamda veya dışkıda kapaklı yumurtalarının görülmesiyle konur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 85"
+  },
+  {
+    "id": "q-2023-2024-086",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 86,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Lenfatik Filariasis Etkeni",
+    "stem": "Aşağıdaki parazitlerden hangisi lenfatik filariasis etkenidir?",
+    "options": [
+      "Dicrocoelium dendriticum",
+      "Fasciola hepatica",
+      "Dracunculus medinensis",
+      "Wuchereria bancrofti",
+      "Schistosoma haematobium"
+    ],
+    "correctIndex": 3,
+    "explanation": "Wuchereria bancrofti lenf damarlarına yerleşerek kronik tıkanıklık ve elefantiyazisle seyreden lenfatik filariasisin en önemli etkenidir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 86"
+  },
+  {
+    "id": "q-2023-2024-087",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 87,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Primer Amibik Meningoensefalit",
+    "stem": "Kontamine su ile temas sonrası burun yoluyla beyine yerleşen ve ani ölümle sonuçlanan Primer Amibik Meningoensefalit etkeni parazit aşağıdakilerden hangisidir?",
+    "options": [
+      "Entamoeba histolytica",
+      "Acanthamoeba spp.",
+      "Naegleria fowleri",
+      "Balamuthia mandrillaris",
+      "Sappinia spp."
+    ],
+    "correctIndex": 2,
+    "explanation": "Sıcak ve durgun tatlı sularla temas sonrasında kribriform plaktan burun yoluyla beyine ulaşarak hızlı ve genellikle ölümcül Primer Amibik Meningoensefalit (PAM) tablosu oluşturan serbest yaşayan amip Naegleria fowleri'dir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 87"
+  },
+  {
+    "id": "q-2023-2024-088",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 88,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Kistik Ekinokokkozis Özellikleri",
+    "stem": "Kistik Ekinokokkozis ile ilgili aşağıda verilenlerden hangisi yanlıştır?",
+    "options": [
+      "... köpek kisti olarak bilinir",
+      "granulosus yumurtalarının ağız yoluyla alınması sonucu bulaşır",
+      "Başta karaciğer, akciğer olmak üzere tüm iç organlara yerleşebilir ve içi sıvı dolu kistlere neden olur",
+      "Akut seyirli bir hastalıktır",
+      "Sekonder kist (nüks) oluşma ihtimali olduğu için hasta takibi gereken bir hastalıktır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Echinococcus granulosus'un oluşturduğu kistik ekinokokkozis (hidatik kist) yıllarca yavaş büyüyen, çoğunlukla kronik seyirli bir hastalıktır; akut seyirli olduğu ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 88"
+  },
+  {
+    "id": "q-2023-2024-089",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 89,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Parazitoloji",
+    "topic": "Fırsatçı Mikrosporidyum Enfeksiyonu",
+    "stem": "İmmun sistemi baskılanmış bireylerde fırsatçı enfeksiyonlara neden olan ve özellikle AIDS hastalarında kronik diyare vakalarının %90'ından sorumlu olduğu bildirilen parazit aşağıdakilerden hangisidir?",
+    "options": [
+      "Enterocytozoon bieneusi",
+      "Acanthamoeba spp.",
+      "Pneumocystis jiroveci",
+      "Balamuthia mandrillaris",
+      "Toxoplasma gondii"
+    ],
+    "correctIndex": 0,
+    "explanation": "Enterocytozoon bieneusi, özellikle immün sistemi baskılanmış AIDS hastalarında fırsatçı enfeksiyon ve kronik diyare etkeni olarak en sık saptanan mikrosporidyum türüdür.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 89"
+  },
+  {
+    "id": "q-2023-2024-090",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 90,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "EKG Kullanım Sınırları",
+    "stem": "Aşağıdaki seçeneklerden hangisi 12 derivasyonlu EKG ile tespit edilemez?",
+    "options": [
+      "Kalp atışlarının hızı ve ritmi",
+      "İmplante edilen kalp pillerinin işlevi",
+      "Kalp odacıklarının konumları ve büyüklükleri",
+      "Atriyumda asemptomatik tıkanıklıkların varlığı",
+      "Ventriküllerin depolarizasyon ve repolarizasyon süreleri."
+    ],
+    "correctIndex": 3,
+    "explanation": "12 derivasyonlu EKG kalbin elektriksel aktivitesini kaydederek hız, ritim, pil işlevi ve depolarizasyon/repolarizasyon süreleri hakkında bilgi verir; ancak atriyumlardaki mekanik/asemptomatik tıkanıklıkları doğrudan tespit edemez.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 90"
+  },
+  {
+    "id": "q-2023-2024-091",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 91,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Kardiyak İyon Kanalları",
+    "stem": "Aşağıdaki seçeneklerden yanlış olanı işaretleyiniz.",
+    "options": [
+      "L tipi Ca kanalları açık kalma süresi en uzun olan kanallardır.",
+      "Düğüm hücrelerinde depolarizasyon içeri doğru Na⁺ akımı ile sağlanır.",
+      "Aksiyon potansiyelinin düzlük evresinde Na⁺ kanalları refrakter durumda kalırlar.",
+      "Kalp dokusunda I_to akımı, çok hızlı aktive olan geçici dışa doğru K⁺ akımı ile oluşur.",
+      "İçeri doğrultucu (I_K1) potasyum kanalları depolarizasyonla kapanıp hiperpolarizasyonla açılırlar."
+    ],
+    "correctIndex": 1,
+    "explanation": "SA ve AV düğüm hücrelerinde aksiyon potansiyelinin depolarizasyon fazı hızlı Na⁺ kanalları ile değil, yavaş L-tipi Ca²⁺ kanallarından içeri doğru Ca²⁺ akımı ile sağlanır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 91"
+  },
+  {
+    "id": "q-2023-2024-092",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 92,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Vektörel Elektrokardiyografi Özellikleri",
+    "stem": "Vektörel elektrokardiyografinin (VEG) özelliklerinden değildir?",
+    "options": [
+      "Normal bir kalpte VEG'nin yönü 59° dir.",
+      "Atriyum ve ventrikülün elektriksel aktivitelerini gösterir.",
+      "Üç düzlemde kayıtlanan potansiyellerin birbirine göre değişimlerini gösterir.",
+      "Kalbin apeksi depolarizasyon dalgasının çoğunda kalbin tabanına göre negatif kalır.",
+      "Kardiyak döngü sırasında kalbin elektriksel aktivitesinin yönünü ve büyüklüğünü verir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ventrikül depolarizasyon dalgası genel olarak kalbin tabanından (septum) apeksine doğru ilerlediği için depolarizasyonun çoğunda apeks, tabana göre negatif değil pozitif potansiyelde kalır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 92"
+  },
+  {
+    "id": "q-2023-2024-093",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 93,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Pacemaker I_f Kanalları",
+    "stem": "Aşağıdaki seçeneklerden yanlış olanı işaretleyiniz.",
+    "options": [
+      "Plato Fazının oluşumundan L tipi kalsiyum kanalları sorumludur.",
+      "Kalp aksiyon potansiyelinde faz 1'in oluşumundan I_to akımları sorumludur.",
+      "Pacemaker hücresi hiperpolarizasyonda I_f kanalları kapanarak eşik değere ulaşır.",
+      "Aksiyon potansiyelinin plato evresinde Na kanalları refrakter durumda kalır.",
+      "Dinlenim zar potansiyelinin belirlenmesinde içeri doğrultucu potasyum kanalları rol oynar."
+    ],
+    "correctIndex": 2,
+    "explanation": "Pacemaker (SA düğüm) hücrelerinde hiperpolarizasyon sırasında I_f (funny) kanalları kapanmaz, aksine açılarak içeri doğru katyon (Na⁺/K⁺) akımını başlatır ve membran potansiyelini eşik değere taşır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 93"
+  },
+  {
+    "id": "q-2023-2024-094",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 94,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Poiseuille Kan Akış Hızı",
+    "stem": "Yarıçapı 2,5 mm olan bir arterin uçları arasındaki basınç farkı 380 Paskal'dır. Kan viskozitesi η = 0,0027 N.s/m², kan akışının olduğu damarın 20 cm uzunluğunda olduğu göz önüne alındığında kanın ortalama hızı kaç m/s'dir?",
+    "options": [
+      "0.816",
+      "1.079",
+      "1.345",
+      "1.623",
+      "1.845"
+    ],
+    "correctIndex": 1,
+    "explanation": "Poiseuille bağıntısında ΔP = 380 Pa, r = 2,5×10⁻³ m, L = 0,20 m ve η = 0,0027 N·s/m² değerleri yerine konduğunda merkez/tepe akış hızı v_max = (ΔP·r²)/(4·η·L) ≈ 1,10 m/s olarak bulunur. Kitapçık anahtarına göre doğru seçenek B (1,079 m/s) olarak verilmiştir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 94"
+  },
+  {
+    "id": "q-2023-2024-095",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 95,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Duvar Kayma Gerilimi",
+    "stem": "Aşağıdaki seçeneklerden yanlış olanı işaretleyiniz.",
+    "options": [
+      "Kayma gerilimi kardiyak döngü sırasında değişmektedir.",
+      "Duvar kayma gerilimi, akan kan tarafından uygulanan teğetsel bir kuvvettir.",
+      "Duvar kayma gerilimi, damar dallanmalarının olduğu alanlarda daha düşüktür.",
+      "Endotel hücreleri duvar kayma gerilimi doğrultusunda şekillerini değiştirirler.",
+      "Aterosklerotik lezyonlar düşük kayma hızı ile karakterize, anormal akım koşullarına sahip alanlarda ortaya çıkmaktadır."
+    ],
+    "correctIndex": 2,
+    "explanation": "Kitapçık yanıt anahtarına göre damar dallanma bölgelerinde duvar kayma gerilimi her yerde düşük olmayıp akım bölünme noktalarında yüksek, dış yan duvarlarda ise düşük/salınımlı değerler gösterir; bu nedenle genel olarak daha düşüktür ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 95"
+  },
+  {
+    "id": "q-2023-2024-096",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 96,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Parabolik Laminer Akış",
+    "stem": "Aşağıdaki ifadelerden hangisi parabolik laminer akışı en iyi şekilde tanımlar?",
+    "options": [
+      "Yüksek momentum difüzyonu ile karakterize edilen bir akış rejimidir.",
+      "Kan akışı, hepsi aynı hızda hareket eden katmanlar halinde hareket eder.",
+      "Kan akışı yüksek basınç alanından düşük basınç alanına doğru hareket eder",
+      "Damar yarıçapındaki küçük değişiklikler, akış direncinde önemli değişikliklere neden olur.",
+      "Kan akışı, damarın merkezinde en yüksek hız katmanına sahip katmanlar halinde hareket eder."
+    ],
+    "correctIndex": 4,
+    "explanation": "Parabolik laminer akışta kan eş merkezli katmanlar halinde akar; damar duvarına temas eden dış katmanda hız sıfıra yakınken, en yüksek hız damarın merkez eksenindedir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 96"
+  },
+  {
+    "id": "q-2023-2024-097",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 97,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Total Akciğer Kapasitesi",
+    "stem": "Total akciğer kapasitesi (TLC) ile ilgili yanlış olan seçeneği işaretleyiniz.",
+    "options": [
+      "TLC'de yetişkinlerde yaşam boyunca belirgin bir değişiklik olmaz.",
+      "TLC'nin % 40'ını fonksiyonel rezidüel kapasitesi oluşturur.",
+      "TLC, ekspiratuvar kaslar ve göğüs duvarı değişikliklerinden etkilenir.",
+      "TLC, maksimum inspirasyon düzeyinde akciğerde bulunan toplam hava hacmidir.",
+      "TLC, fonksiyonel rezidüel kapasitesi ile inspirasyon kapasitesinin toplamına eşittir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Total akciğer kapasitesi (TLC) maksimum inspirasyon sonunda ölçüldüğünden ekspiratuvar kaslardan değil, inspiratuvar kas kuvvetinden ve akciğer-göğüs kafesi kompliyansından etkilenir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 97"
+  },
+  {
+    "id": "q-2023-2024-098",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 98,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Sürfaktan Biyofiziksel İşlevleri",
+    "stem": "Aşağıdaki ifadelerden hangisi sürfaktan'ın işlevi değildir?",
+    "options": [
+      "Alveol açılma basıncında artış.",
+      "Akciğer kompliyansında artış.",
+      "Solunum işi artışı (direnç azalması).",
+      "Kalıcı düşük yüzey gerilimi sağlar.",
+      "Alveol sıvı tahliyesinde yardımcı olur"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pulmoner sürfaktan alveol yüzey gerilimini düşürerek Laplace yasasına göre alveol açılma basıncını artırmaz, aksine azaltır; böylece akciğer kompliyansını artırır ve kollapsı önler.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 98"
+  },
+  {
+    "id": "q-2023-2024-099",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 99,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Yüzey Gerilimi Fiziği",
+    "stem": "Aşağıdaki seçeneklerden yanlış olanı işaretleyiniz.",
+    "options": [
+      "Yüzey gerilimi, yüzeye paralel olarak etkir.",
+      "Deterjanlar, suyun yüzey gerilimini küçültürler.",
+      "Yüzey gerilimi, bir yüzeyi büzüştürecek şekilde etki eder.",
+      "Sürfaktan molekülleri, genellikle hava ile suyun birleştiği yerde yoğunlaşır.",
+      "Sıvı yüzeyinde herhangi bir moleküle etkiyen kuvvetlerin bileşkesi sıvının dışına doğrudur."
+    ],
+    "correctIndex": 4,
+    "explanation": "Sıvı yüzeyindeki moleküllere alt ve yanlardaki komşu moleküller tarafından kohezyon kuvveti uygulandığından bileşke kuvvet sıvının dışına değil, sıvının içine doğru yönelir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 99"
+  },
+  {
+    "id": "q-2023-2024-100",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 100,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Biyofizik",
+    "topic": "Helyum Dilüsyon FRC Hesabı",
+    "stem": "Fonksiyonel rezidüel kapasite tahmininde, kişi bir spirometreden hava-helyum karışımını solur. Spirometrenin hacmi 10 litre'dir ve kişi gaz karışımını solumadan önce helyum konsantrasyonu % 5,0'dır. Denek spirometreden nefes aldıktan sonra helyumun fraksiyonel konsantrasyonu % 4,17'ye düştü. FRC kaç litredir?",
+    "options": [
+      "1.3",
+      "1.6",
+      "1.8",
+      "2.0",
+      "2.2"
+    ],
+    "correctIndex": 3,
+    "explanation": "Helyum dilüsyon denklemine (C₁·V₁ = C₂·(V₁ + FRC)) göre 5,0 × 10 = 4,17 × (10 + FRC) işleminden 10 + FRC ≈ 12,0 ve FRC ≈ 2,0 L elde edilir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 100"
+  },
+  {
+    "id": "q-2023-2024-101",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 101,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "Miyokard Enfarktüsü Komplikasyonları",
+    "stem": "Miyokard enfarktüsünde en sık ölüm sebebi nedir?",
+    "options": [
+      "Kalp yetersizliği",
+      "Perikardit",
+      "Miyokardit",
+      "Aritmi",
+      "Aort diseksiyonu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Akut miyokard enfarktüsünde özellikle erken dönemde ve hastane dışı ölümlerde en sık ölüm nedeni ventriküler fibrilasyon başta olmak üzere ölümcül aritmilerdir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 101"
+  },
+  {
+    "id": "q-2023-2024-102",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 102,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "Koroner Arter Hastalığı Etiyolojisi",
+    "stem": "Koroner arter hastalığının en sık nedeni nedir?",
+    "options": [
+      "Koroner diseksiyon",
+      "Ateroskleroz",
+      "Koroner anomali",
+      "Koroner arterit",
+      "Kawasaki sendromu"
+    ],
+    "correctIndex": 1,
+    "explanation": "Koroner arter hastalığının ezici çoğunlukta en sık etiyolojik nedeni, koroner arter duvarında plak oluşumuyla lümeni daraltan aterosklerozdur.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 102"
+  },
+  {
+    "id": "q-2023-2024-103",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 103,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "MI Makroskopik Değişiklikleri",
+    "stem": "Miyokard enfarktüsünde koyu noktalanma ne zaman görünür?",
+    "options": [
+      "0-1 saat arası",
+      "1-4 saat arası",
+      "4-12 saat arası",
+      "12-24 saat arası",
+      "3. Gün sonrası"
+    ],
+    "correctIndex": 3,
+    "explanation": "Miyokard enfarktüsünün makroskopik evriminde koyu noktalanma (dark mottling) genellikle iskemi başlangıcından sonraki 12–24 saat arasında belirginleşir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 103"
+  },
+  {
+    "id": "q-2023-2024-104",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 104,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "MI Biyobelirteçleri Kinetiği",
+    "stem": "Miyokard enfarktüsünde en hızlı yükselen değişken hangisidir?",
+    "options": [
+      "CK-MB",
+      "SGOT (Serum Glutamik Oksaloasetik Transaminaz)",
+      "Miyoglobin",
+      "Laktik Dehidrogenaz",
+      "SGPT (Serum Glutamik Piruvik Transaminaz)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Miyoglobin düşük molekül ağırlıklı bir protein olup akut miyokard hasarından sonra 1–3 saat içinde kanda en erken (en hızlı) yükselen biyobelirteçtir; CK-MB, AST ve LDH daha sonra yükselir.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 104"
+  },
+  {
+    "id": "q-2023-2024-105",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 105,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "KOAH Genel Özellikleri",
+    "stem": "Kronik Obstrüktif Akciğer Hastalığı (KOAH) ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "Zararlı gaz ve partiküllere karşı oluşmuş anormal inflamatuar cevapla karakterize sistemik bir hastalıktır.",
+      "Akciğer tutulumu ilerleyici hava yolu obstrüksiyonu ile karakterizedir.",
+      "KOAH, sadece hava yollarını tutan bir hastalıktır.",
+      "Önlenebilir ve tedavi edilebilir bir hastalıktır.",
+      "Patogenezinde çok sayıda hücre ve mediatörler rol alır."
+    ],
+    "correctIndex": 2,
+    "explanation": "KOAH yalnızca hava yollarını tutan bir hastalık değil; akciğer parankimi (amfizem), pulmoner damar yatağı ve sistemik inflamasyonla seyreden çok sistemli bir hastalıktır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 105"
+  },
+  {
+    "id": "q-2023-2024-106",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 106,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "Bronkopulmoner Segment Sayıları",
+    "stem": "Hava yolu anatomisi ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "Sağ üst lop, üç sub-segmente ayrılır.",
+      "Sol üst lop, üç sub-segmente ayrılır.",
+      "Sağ alt lop, beş sub-segmente ayrılır.",
+      "Sol alt lop, beş sub-segmente ayrılır.",
+      "Sağ orta lop, iki sub-segmente ayrılır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Sağ üst lob üç, sağ orta lob iki ve sağ/sol alt loblar beşer bronkopulmoner segmente ayrılırken sol üst lob (süperior divizyon ve lingula) üç değil dört veya beş segmente ayrılır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 106"
+  },
+  {
+    "id": "q-2023-2024-107",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 107,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "Büyük Havayolu Epitel Hücreleri",
+    "stem": "Büyük hava yollarında görülmeyen hücre aşağıdakilerden hangisidir?",
+    "options": [
+      "Tek katlı küboid hücre",
+      "Goblet hücresi",
+      "Fırçamsı hücre",
+      "Küçük granül hücresi",
+      "Bazal hücre"
+    ],
+    "correctIndex": 0,
+    "explanation": "Büyük hava yolları (trakea ve ana bronşlar) goblet, fırçamsı, küçük granül ve bazal hücreleri içeren yalancı çok katlı silyalı prizmatik epitel ile döşelidir. Tek katlı küboid epitel ise küçük bronşiyollerde görülür.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 107"
+  },
+  {
+    "id": "q-2023-2024-108",
+    "year": 2024,
+    "academicYear": "2023-2024",
+    "questionNumber": 108,
+    "committee": "2. Kurul (TEM 2)",
+    "subject": "Entegre Sorular",
+    "topic": "Arter Kan Gazı Yorumu",
+    "stem": "Arter kan gazları ile aşağıdaki bilgilerden hangisi yanlıştır?",
+    "options": [
+      "Respiratuar asidoz'da pH düşer, CO₂ artar.",
+      "Respiratuar alkaloz'da pH yükselir, HCO₃⁻ artar.",
+      "Metabolik asidoz'da pH düşer, HCO₃⁻ düşer.",
+      "Metabolik alkaloz'da pH yükselir, CO₂ artar.",
+      "Asidoz demek için pH<7,35 olmalı, alkaloz demek için de pH>7,45 olmalıdır."
+    ],
+    "correctIndex": 1,
+    "explanation": "Respiratuar alkalozda hiperventilasyonla CO₂ düştüğü için pH yükselir ve böbrek kompansasyonu HCO₃⁻ düzeyini artırarak değil azaltarak yanıt verir. Bu nedenle HCO₃⁻ artar ifadesi yanlıştır.",
+    "reference": "Dönem 2 · 2. Kurul (TEM 2) · 2023-2024 Sınavı, Soru 108"
+  }
+]
